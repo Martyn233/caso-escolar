@@ -1,0 +1,146 @@
+[
+    {
+        "model": "escuela.matricula",
+        "pk": 1,
+        "fields": {
+            "alumno": 1,
+            "curso": 1,
+            "estado": "ACTIVA",
+            "fecha_inscripcion": "2026-07-20",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.matricula",
+        "pk": 2,
+        "fields": {
+            "alumno": 2,
+            "curso": 1,
+            "estado": "ACTIVA",
+            "fecha_inscripcion": "2026-07-20",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.matricula",
+        "pk": 3,
+        "fields": {
+            "alumno": 3,
+            "curso": 1,
+            "estado": "ACTIVA",
+            "fecha_inscripcion": "2026-07-20",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.matricula",
+        "pk": 4,
+        "fields": {
+            "alumno": 4,
+            "curso": 1,
+            "estado": "ACTIVA",
+            "fecha_inscripcion": "2026-07-20",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.matricula",
+        "pk": 5,
+        "fields": {
+            "alumno": 5,
+            "curso": 1,
+            "estado": "ACTIVA",
+            "fecha_inscripcion": "2026-07-20",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.matricula",
+        "pk": 6,
+        "fields": {
+            "alumno": 6,
+            "curso": 1,
+            "estado": "ACTIVA",
+            "fecha_inscripcion": "2026-07-20",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.matricula",
+        "pk": 7,
+        "fields": {
+            "alumno": 7,
+            "curso": 2,
+            "estado": "ACTIVA",
+            "fecha_inscripcion": "2026-07-20",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.matricula",
+        "pk": 8,
+        "fields": {
+            "alumno": 8,
+            "curso": 2,
+            "estado": "ACTIVA",
+            "fecha_inscripcion": "2026-07-20",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.matricula",
+        "pk": 9,
+        "fields": {
+            "alumno": 9,
+            "curso": 2,
+            "estado": "ACTIVA",
+            "fecha_inscripcion": "2026-07-20",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.matricula",
+        "pk": 10,
+        "fields": {
+            "alumno": 10,
+            "curso": 2,
+            "estado": "ACTIVA",
+            "fecha_inscripcion": "2026-07-20",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.matricula",
+        "pk": 11,
+        "fields": {
+            "alumno": 11,
+            "curso": 2,
+            "estado": "ACTIVA",
+            "fecha_inscripcion": "2026-07-20",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.matricula",
+        "pk": 12,
+        "fields": {
+            "alumno": 12,
+            "curso": 2,
+            "estado": "RETIRADA",
+            "fecha_inscripcion": "2026-07-20",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    }
+]

@@ -1,0 +1,2342 @@
+[
+    {
+        "model": "escuela.calificacion",
+        "pk": 1,
+        "fields": {
+            "clase": 1,
+            "alumno": 1,
+            "nota": "6.7",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 2,
+        "fields": {
+            "clase": 1,
+            "alumno": 1,
+            "nota": "6.0",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 3,
+        "fields": {
+            "clase": 1,
+            "alumno": 1,
+            "nota": "5.6",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 4,
+        "fields": {
+            "clase": 2,
+            "alumno": 1,
+            "nota": "6.6",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 5,
+        "fields": {
+            "clase": 2,
+            "alumno": 1,
+            "nota": "4.8",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 6,
+        "fields": {
+            "clase": 2,
+            "alumno": 1,
+            "nota": "6.3",
+            "ponderacion": "40.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 7,
+        "fields": {
+            "clase": 3,
+            "alumno": 1,
+            "nota": "5.9",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 8,
+        "fields": {
+            "clase": 3,
+            "alumno": 1,
+            "nota": "5.9",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 9,
+        "fields": {
+            "clase": 3,
+            "alumno": 1,
+            "nota": "5.6",
+            "ponderacion": "40.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 10,
+        "fields": {
+            "clase": 4,
+            "alumno": 1,
+            "nota": "6.5",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 11,
+        "fields": {
+            "clase": 4,
+            "alumno": 1,
+            "nota": "4.9",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 12,
+        "fields": {
+            "clase": 4,
+            "alumno": 1,
+            "nota": "5.6",
+            "ponderacion": "40.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 13,
+        "fields": {
+            "clase": 5,
+            "alumno": 1,
+            "nota": "6.4",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 14,
+        "fields": {
+            "clase": 5,
+            "alumno": 1,
+            "nota": "4.9",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 15,
+        "fields": {
+            "clase": 5,
+            "alumno": 1,
+            "nota": "6.4",
+            "ponderacion": "40.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 16,
+        "fields": {
+            "clase": 1,
+            "alumno": 2,
+            "nota": "5.4",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 17,
+        "fields": {
+            "clase": 1,
+            "alumno": 2,
+            "nota": "4.6",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 18,
+        "fields": {
+            "clase": 1,
+            "alumno": 2,
+            "nota": "5.6",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 19,
+        "fields": {
+            "clase": 2,
+            "alumno": 2,
+            "nota": "5.8",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 20,
+        "fields": {
+            "clase": 2,
+            "alumno": 2,
+            "nota": "4.5",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 21,
+        "fields": {
+            "clase": 2,
+            "alumno": 2,
+            "nota": "5.9",
+            "ponderacion": "40.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 22,
+        "fields": {
+            "clase": 3,
+            "alumno": 2,
+            "nota": "5.5",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 23,
+        "fields": {
+            "clase": 3,
+            "alumno": 2,
+            "nota": "5.0",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 24,
+        "fields": {
+            "clase": 3,
+            "alumno": 2,
+            "nota": "5.8",
+            "ponderacion": "40.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 25,
+        "fields": {
+            "clase": 4,
+            "alumno": 2,
+            "nota": "6.3",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 26,
+        "fields": {
+            "clase": 4,
+            "alumno": 2,
+            "nota": "5.1",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 27,
+        "fields": {
+            "clase": 4,
+            "alumno": 2,
+            "nota": "4.3",
+            "ponderacion": "40.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 28,
+        "fields": {
+            "clase": 5,
+            "alumno": 2,
+            "nota": "5.9",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 29,
+        "fields": {
+            "clase": 5,
+            "alumno": 2,
+            "nota": "4.8",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 30,
+        "fields": {
+            "clase": 5,
+            "alumno": 2,
+            "nota": "5.3",
+            "ponderacion": "40.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 31,
+        "fields": {
+            "clase": 1,
+            "alumno": 3,
+            "nota": "5.3",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 32,
+        "fields": {
+            "clase": 1,
+            "alumno": 3,
+            "nota": "6.0",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 33,
+        "fields": {
+            "clase": 1,
+            "alumno": 3,
+            "nota": "6.3",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 34,
+        "fields": {
+            "clase": 2,
+            "alumno": 3,
+            "nota": "7.0",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 35,
+        "fields": {
+            "clase": 2,
+            "alumno": 3,
+            "nota": "6.7",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 36,
+        "fields": {
+            "clase": 2,
+            "alumno": 3,
+            "nota": "7.0",
+            "ponderacion": "40.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 37,
+        "fields": {
+            "clase": 3,
+            "alumno": 3,
+            "nota": "5.3",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 38,
+        "fields": {
+            "clase": 3,
+            "alumno": 3,
+            "nota": "5.9",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 39,
+        "fields": {
+            "clase": 3,
+            "alumno": 3,
+            "nota": "5.8",
+            "ponderacion": "40.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 40,
+        "fields": {
+            "clase": 4,
+            "alumno": 3,
+            "nota": "5.4",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 41,
+        "fields": {
+            "clase": 4,
+            "alumno": 3,
+            "nota": "5.4",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 42,
+        "fields": {
+            "clase": 4,
+            "alumno": 3,
+            "nota": "6.0",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 43,
+        "fields": {
+            "clase": 5,
+            "alumno": 3,
+            "nota": "6.3",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 44,
+        "fields": {
+            "clase": 5,
+            "alumno": 3,
+            "nota": "5.5",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 45,
+        "fields": {
+            "clase": 5,
+            "alumno": 3,
+            "nota": "5.1",
+            "ponderacion": "40.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 46,
+        "fields": {
+            "clase": 1,
+            "alumno": 4,
+            "nota": "5.0",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 47,
+        "fields": {
+            "clase": 1,
+            "alumno": 4,
+            "nota": "5.7",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 48,
+        "fields": {
+            "clase": 1,
+            "alumno": 4,
+            "nota": "4.4",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 49,
+        "fields": {
+            "clase": 2,
+            "alumno": 4,
+            "nota": "3.8",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 50,
+        "fields": {
+            "clase": 2,
+            "alumno": 4,
+            "nota": "3.6",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 51,
+        "fields": {
+            "clase": 2,
+            "alumno": 4,
+            "nota": "5.0",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 52,
+        "fields": {
+            "clase": 3,
+            "alumno": 4,
+            "nota": "5.7",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 53,
+        "fields": {
+            "clase": 3,
+            "alumno": 4,
+            "nota": "4.8",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 54,
+        "fields": {
+            "clase": 3,
+            "alumno": 4,
+            "nota": "4.5",
+            "ponderacion": "40.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 55,
+        "fields": {
+            "clase": 4,
+            "alumno": 4,
+            "nota": "3.5",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 56,
+        "fields": {
+            "clase": 4,
+            "alumno": 4,
+            "nota": "4.3",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 57,
+        "fields": {
+            "clase": 4,
+            "alumno": 4,
+            "nota": "4.7",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 58,
+        "fields": {
+            "clase": 5,
+            "alumno": 4,
+            "nota": "4.9",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 59,
+        "fields": {
+            "clase": 5,
+            "alumno": 4,
+            "nota": "4.1",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 60,
+        "fields": {
+            "clase": 5,
+            "alumno": 4,
+            "nota": "4.5",
+            "ponderacion": "40.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 61,
+        "fields": {
+            "clase": 1,
+            "alumno": 5,
+            "nota": "6.2",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 62,
+        "fields": {
+            "clase": 1,
+            "alumno": 5,
+            "nota": "5.4",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 63,
+        "fields": {
+            "clase": 1,
+            "alumno": 5,
+            "nota": "6.4",
+            "ponderacion": "40.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 64,
+        "fields": {
+            "clase": 2,
+            "alumno": 5,
+            "nota": "4.8",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 65,
+        "fields": {
+            "clase": 2,
+            "alumno": 5,
+            "nota": "6.0",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 66,
+        "fields": {
+            "clase": 2,
+            "alumno": 5,
+            "nota": "5.0",
+            "ponderacion": "40.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 67,
+        "fields": {
+            "clase": 3,
+            "alumno": 5,
+            "nota": "5.9",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 68,
+        "fields": {
+            "clase": 3,
+            "alumno": 5,
+            "nota": "5.9",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 69,
+        "fields": {
+            "clase": 3,
+            "alumno": 5,
+            "nota": "5.2",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 70,
+        "fields": {
+            "clase": 4,
+            "alumno": 5,
+            "nota": "5.9",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 71,
+        "fields": {
+            "clase": 4,
+            "alumno": 5,
+            "nota": "5.6",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 72,
+        "fields": {
+            "clase": 4,
+            "alumno": 5,
+            "nota": "4.0",
+            "ponderacion": "40.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 73,
+        "fields": {
+            "clase": 5,
+            "alumno": 5,
+            "nota": "4.4",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 74,
+        "fields": {
+            "clase": 5,
+            "alumno": 5,
+            "nota": "5.9",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 75,
+        "fields": {
+            "clase": 5,
+            "alumno": 5,
+            "nota": "5.4",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 76,
+        "fields": {
+            "clase": 1,
+            "alumno": 6,
+            "nota": "4.3",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 77,
+        "fields": {
+            "clase": 1,
+            "alumno": 6,
+            "nota": "4.7",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 78,
+        "fields": {
+            "clase": 1,
+            "alumno": 6,
+            "nota": "4.4",
+            "ponderacion": "40.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 79,
+        "fields": {
+            "clase": 2,
+            "alumno": 6,
+            "nota": "4.3",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 80,
+        "fields": {
+            "clase": 2,
+            "alumno": 6,
+            "nota": "4.2",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 81,
+        "fields": {
+            "clase": 2,
+            "alumno": 6,
+            "nota": "3.9",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 82,
+        "fields": {
+            "clase": 3,
+            "alumno": 6,
+            "nota": "3.6",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 83,
+        "fields": {
+            "clase": 3,
+            "alumno": 6,
+            "nota": "4.9",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 84,
+        "fields": {
+            "clase": 3,
+            "alumno": 6,
+            "nota": "4.0",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 85,
+        "fields": {
+            "clase": 4,
+            "alumno": 6,
+            "nota": "4.6",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 86,
+        "fields": {
+            "clase": 4,
+            "alumno": 6,
+            "nota": "4.8",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 87,
+        "fields": {
+            "clase": 4,
+            "alumno": 6,
+            "nota": "3.8",
+            "ponderacion": "40.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 88,
+        "fields": {
+            "clase": 5,
+            "alumno": 6,
+            "nota": "4.9",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 89,
+        "fields": {
+            "clase": 5,
+            "alumno": 6,
+            "nota": "4.7",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 90,
+        "fields": {
+            "clase": 5,
+            "alumno": 6,
+            "nota": "4.5",
+            "ponderacion": "40.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 91,
+        "fields": {
+            "clase": 6,
+            "alumno": 7,
+            "nota": "6.9",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 92,
+        "fields": {
+            "clase": 6,
+            "alumno": 7,
+            "nota": "6.4",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 93,
+        "fields": {
+            "clase": 6,
+            "alumno": 7,
+            "nota": "5.2",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 94,
+        "fields": {
+            "clase": 7,
+            "alumno": 7,
+            "nota": "6.5",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 95,
+        "fields": {
+            "clase": 7,
+            "alumno": 7,
+            "nota": "5.9",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 96,
+        "fields": {
+            "clase": 7,
+            "alumno": 7,
+            "nota": "5.0",
+            "ponderacion": "40.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 97,
+        "fields": {
+            "clase": 8,
+            "alumno": 7,
+            "nota": "5.1",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 98,
+        "fields": {
+            "clase": 8,
+            "alumno": 7,
+            "nota": "6.0",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 99,
+        "fields": {
+            "clase": 8,
+            "alumno": 7,
+            "nota": "6.8",
+            "ponderacion": "40.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 100,
+        "fields": {
+            "clase": 9,
+            "alumno": 7,
+            "nota": "7.0",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 101,
+        "fields": {
+            "clase": 9,
+            "alumno": 7,
+            "nota": "5.6",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 102,
+        "fields": {
+            "clase": 9,
+            "alumno": 7,
+            "nota": "6.5",
+            "ponderacion": "40.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 103,
+        "fields": {
+            "clase": 10,
+            "alumno": 7,
+            "nota": "6.0",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 104,
+        "fields": {
+            "clase": 10,
+            "alumno": 7,
+            "nota": "6.7",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 105,
+        "fields": {
+            "clase": 10,
+            "alumno": 7,
+            "nota": "5.1",
+            "ponderacion": "40.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 106,
+        "fields": {
+            "clase": 6,
+            "alumno": 8,
+            "nota": "3.4",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 107,
+        "fields": {
+            "clase": 6,
+            "alumno": 8,
+            "nota": "3.1",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 108,
+        "fields": {
+            "clase": 6,
+            "alumno": 8,
+            "nota": "4.0",
+            "ponderacion": "40.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 109,
+        "fields": {
+            "clase": 7,
+            "alumno": 8,
+            "nota": "3.7",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 110,
+        "fields": {
+            "clase": 7,
+            "alumno": 8,
+            "nota": "2.4",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 111,
+        "fields": {
+            "clase": 7,
+            "alumno": 8,
+            "nota": "3.7",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 112,
+        "fields": {
+            "clase": 8,
+            "alumno": 8,
+            "nota": "3.0",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 113,
+        "fields": {
+            "clase": 8,
+            "alumno": 8,
+            "nota": "3.0",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 114,
+        "fields": {
+            "clase": 8,
+            "alumno": 8,
+            "nota": "2.9",
+            "ponderacion": "40.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 115,
+        "fields": {
+            "clase": 9,
+            "alumno": 8,
+            "nota": "3.9",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 116,
+        "fields": {
+            "clase": 9,
+            "alumno": 8,
+            "nota": "2.7",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 117,
+        "fields": {
+            "clase": 9,
+            "alumno": 8,
+            "nota": "3.7",
+            "ponderacion": "40.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 118,
+        "fields": {
+            "clase": 10,
+            "alumno": 8,
+            "nota": "2.9",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 119,
+        "fields": {
+            "clase": 10,
+            "alumno": 8,
+            "nota": "3.5",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 120,
+        "fields": {
+            "clase": 10,
+            "alumno": 8,
+            "nota": "3.0",
+            "ponderacion": "40.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 121,
+        "fields": {
+            "clase": 6,
+            "alumno": 9,
+            "nota": "6.8",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 122,
+        "fields": {
+            "clase": 6,
+            "alumno": 9,
+            "nota": "5.8",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 123,
+        "fields": {
+            "clase": 6,
+            "alumno": 9,
+            "nota": "6.0",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 124,
+        "fields": {
+            "clase": 7,
+            "alumno": 9,
+            "nota": "6.5",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 125,
+        "fields": {
+            "clase": 7,
+            "alumno": 9,
+            "nota": "6.9",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 126,
+        "fields": {
+            "clase": 7,
+            "alumno": 9,
+            "nota": "6.5",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 127,
+        "fields": {
+            "clase": 8,
+            "alumno": 9,
+            "nota": "7.0",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 128,
+        "fields": {
+            "clase": 8,
+            "alumno": 9,
+            "nota": "6.9",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 129,
+        "fields": {
+            "clase": 8,
+            "alumno": 9,
+            "nota": "7.0",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 130,
+        "fields": {
+            "clase": 9,
+            "alumno": 9,
+            "nota": "6.0",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 131,
+        "fields": {
+            "clase": 9,
+            "alumno": 9,
+            "nota": "6.5",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 132,
+        "fields": {
+            "clase": 9,
+            "alumno": 9,
+            "nota": "7.0",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 133,
+        "fields": {
+            "clase": 10,
+            "alumno": 9,
+            "nota": "7.0",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 134,
+        "fields": {
+            "clase": 10,
+            "alumno": 9,
+            "nota": "6.7",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 135,
+        "fields": {
+            "clase": 10,
+            "alumno": 9,
+            "nota": "7.0",
+            "ponderacion": "40.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 136,
+        "fields": {
+            "clase": 6,
+            "alumno": 10,
+            "nota": "5.3",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 137,
+        "fields": {
+            "clase": 6,
+            "alumno": 10,
+            "nota": "5.6",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 138,
+        "fields": {
+            "clase": 6,
+            "alumno": 10,
+            "nota": "5.3",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 139,
+        "fields": {
+            "clase": 7,
+            "alumno": 10,
+            "nota": "5.8",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 140,
+        "fields": {
+            "clase": 7,
+            "alumno": 10,
+            "nota": "5.6",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 141,
+        "fields": {
+            "clase": 7,
+            "alumno": 10,
+            "nota": "4.9",
+            "ponderacion": "40.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 142,
+        "fields": {
+            "clase": 8,
+            "alumno": 10,
+            "nota": "5.8",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 143,
+        "fields": {
+            "clase": 8,
+            "alumno": 10,
+            "nota": "5.1",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 144,
+        "fields": {
+            "clase": 8,
+            "alumno": 10,
+            "nota": "5.0",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 145,
+        "fields": {
+            "clase": 9,
+            "alumno": 10,
+            "nota": "4.6",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 146,
+        "fields": {
+            "clase": 9,
+            "alumno": 10,
+            "nota": "4.7",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 147,
+        "fields": {
+            "clase": 9,
+            "alumno": 10,
+            "nota": "5.8",
+            "ponderacion": "40.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 148,
+        "fields": {
+            "clase": 10,
+            "alumno": 10,
+            "nota": "4.6",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 149,
+        "fields": {
+            "clase": 10,
+            "alumno": 10,
+            "nota": "4.6",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 150,
+        "fields": {
+            "clase": 10,
+            "alumno": 10,
+            "nota": "3.9",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 151,
+        "fields": {
+            "clase": 6,
+            "alumno": 11,
+            "nota": "5.6",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 152,
+        "fields": {
+            "clase": 6,
+            "alumno": 11,
+            "nota": "7.0",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 153,
+        "fields": {
+            "clase": 6,
+            "alumno": 11,
+            "nota": "6.1",
+            "ponderacion": "40.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 154,
+        "fields": {
+            "clase": 7,
+            "alumno": 11,
+            "nota": "6.7",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 155,
+        "fields": {
+            "clase": 7,
+            "alumno": 11,
+            "nota": "6.3",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 156,
+        "fields": {
+            "clase": 7,
+            "alumno": 11,
+            "nota": "5.9",
+            "ponderacion": "40.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 157,
+        "fields": {
+            "clase": 8,
+            "alumno": 11,
+            "nota": "5.7",
+            "ponderacion": "30.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 158,
+        "fields": {
+            "clase": 8,
+            "alumno": 11,
+            "nota": "7.0",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 159,
+        "fields": {
+            "clase": 8,
+            "alumno": 11,
+            "nota": "6.3",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 160,
+        "fields": {
+            "clase": 9,
+            "alumno": 11,
+            "nota": "6.4",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 161,
+        "fields": {
+            "clase": 9,
+            "alumno": 11,
+            "nota": "6.0",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 162,
+        "fields": {
+            "clase": 9,
+            "alumno": 11,
+            "nota": "6.0",
+            "ponderacion": "40.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 163,
+        "fields": {
+            "clase": 10,
+            "alumno": 11,
+            "nota": "5.7",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 164,
+        "fields": {
+            "clase": 10,
+            "alumno": 11,
+            "nota": "6.9",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 165,
+        "fields": {
+            "clase": 10,
+            "alumno": 11,
+            "nota": "7.0",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 166,
+        "fields": {
+            "clase": 6,
+            "alumno": 12,
+            "nota": "5.6",
+            "ponderacion": "30.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 167,
+        "fields": {
+            "clase": 6,
+            "alumno": 12,
+            "nota": "5.5",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 168,
+        "fields": {
+            "clase": 6,
+            "alumno": 12,
+            "nota": "6.0",
+            "ponderacion": "40.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 169,
+        "fields": {
+            "clase": 7,
+            "alumno": 12,
+            "nota": "6.0",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 170,
+        "fields": {
+            "clase": 7,
+            "alumno": 12,
+            "nota": "6.0",
+            "ponderacion": "30.00",
+            "observacion": "Entregó atrasado",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 171,
+        "fields": {
+            "clase": 7,
+            "alumno": 12,
+            "nota": "6.3",
+            "ponderacion": "40.00",
+            "observacion": "Excelente trabajo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 172,
+        "fields": {
+            "clase": 8,
+            "alumno": 12,
+            "nota": "5.1",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 173,
+        "fields": {
+            "clase": 8,
+            "alumno": 12,
+            "nota": "5.5",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 174,
+        "fields": {
+            "clase": 8,
+            "alumno": 12,
+            "nota": "5.0",
+            "ponderacion": "40.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 175,
+        "fields": {
+            "clase": 9,
+            "alumno": 12,
+            "nota": "4.8",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 176,
+        "fields": {
+            "clase": 9,
+            "alumno": 12,
+            "nota": "5.3",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 177,
+        "fields": {
+            "clase": 9,
+            "alumno": 12,
+            "nota": "6.2",
+            "ponderacion": "40.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 178,
+        "fields": {
+            "clase": 10,
+            "alumno": 12,
+            "nota": "5.1",
+            "ponderacion": "30.00",
+            "observacion": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 179,
+        "fields": {
+            "clase": 10,
+            "alumno": 12,
+            "nota": "4.6",
+            "ponderacion": "30.00",
+            "observacion": "Muy participativo",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.calificacion",
+        "pk": 180,
+        "fields": {
+            "clase": 10,
+            "alumno": 12,
+            "nota": "5.1",
+            "ponderacion": "40.00",
+            "observacion": "Debe mejorar",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    }
+]

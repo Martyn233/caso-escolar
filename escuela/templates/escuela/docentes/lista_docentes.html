@@ -1,0 +1,38 @@
+{% extends 'escuela/base_gestion.html' %}
+
+{% block title %}Listado de Docentes{% endblock %}
+
+{% block gestion %}
+<h3>Listado de Docentes</h3>
+<br>
+
+<a href="{% url 'crear_docente' %}" class="btn btn-primary">Agregar Docente</a>
+<br>
+<br>
+
+<table class="table table-hover tabla-datos">
+    <thead class="table-dark">
+        <tr>
+            <th>Id</th>
+            <th>Docente</th>
+            <th>RUT</th>
+            <th>Especialidad</th>
+            <th>Fecha Contratación</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for docente in object_list %}
+        <tr>
+            <td>{{ docente.id }}</td>
+            <td>{{ docente.usuario.get_full_name|default:docente.usuario.username }}</td>
+            <td>{{ docente.usuario.rut|default:'--' }}</td>
+            <td>{{ docente.especialidad }}</td>
+            <td>{{ docente.fecha_contratacion }}</td>
+            {% include 'escuela/compartido/acciones.html' with editar='editar_docente' eliminar='eliminar_docente' detalle='detalle_docente' pk=docente.pk %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

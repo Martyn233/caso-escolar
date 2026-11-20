@@ -1,0 +1,362 @@
+[
+    {
+        "model": "escuela.usuario",
+        "pk": 101,
+        "fields": {
+            "username": "perro.thisisfine",
+            "password": "pbkdf2_sha256$1500000$BcqOGA208eiJcsjRp510oR$oOx+NigWs8YYt2zh0goQZaVnDiflEOzOfFbsBXCN99c=",
+            "first_name": "Perro",
+            "last_name": "This Is Fine",
+            "email": "perro.thisisfine@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "ADMIN",
+            "rut": "23.929.011-6",
+            "telefono": "+56925988000",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 102,
+        "fields": {
+            "username": "harold.dolor",
+            "password": "pbkdf2_sha256$1500000$MEJr6h2P77f2e6SckZYcuY$0YhqK1X5nUsMt6P/tegUo1zGU0CY1m51bUtDKy12/TQ=",
+            "first_name": "Harold",
+            "last_name": "Ocultando el Dolor",
+            "email": "harold.dolor@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "DOCENTE",
+            "rut": "24.066.922-6",
+            "telefono": "+56952880483",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 103,
+        "fields": {
+            "username": "gato.grumpy",
+            "password": "pbkdf2_sha256$1500000$SWZIsMF52cDhqMdyO5eJd6$ARkKOsFfUwbpnJtXqZeJAdu7RGaH2MJYiXgw1sMbyDU=",
+            "first_name": "Grumpy",
+            "last_name": "Cat",
+            "email": "gato.grumpy@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "DOCENTE",
+            "rut": "24.204.833-4",
+            "telefono": "+56977446522",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 104,
+        "fields": {
+            "username": "chad.gigachad",
+            "password": "pbkdf2_sha256$1500000$3YqyujQ0yyCfgHQmCD8PVa$EXs9ejE0a+AT7yRCJOhfuFQdn6fzDTJJttMgKMSyUl4=",
+            "first_name": "Chad",
+            "last_name": "Gigachad",
+            "email": "chad.gigachad@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "DOCENTE",
+            "rut": "24.342.744-4",
+            "telefono": "+56978695681",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 105,
+        "fields": {
+            "username": "meme.stonks",
+            "password": "pbkdf2_sha256$1500000$MnsKE9I6PEFJPZXIkb5XeG$l2dmbEOwNrRdDjoNtYX2UEnj+mxy4sMpYnCvFDxYluA=",
+            "first_name": "Meme Man",
+            "last_name": "Stonks",
+            "email": "meme.stonks@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "DOCENTE",
+            "rut": "24.480.655-4",
+            "telefono": "+56996865468",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 106,
+        "fields": {
+            "username": "shrek.ogro",
+            "password": "pbkdf2_sha256$1500000$XrXXD8tODEMmoCvmoOY2ve$Rw9JtmKbJcJNRxO/OTa3RjxgLDrl2pRkizdmRKaKQi8=",
+            "first_name": "Shrek",
+            "last_name": "Del Pantano",
+            "email": "shrek.ogro@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "DOCENTE",
+            "rut": "24.618.566-2",
+            "telefono": "+56923775684",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 107,
+        "fields": {
+            "username": "doge.shiba",
+            "password": "pbkdf2_sha256$1500000$hxUklLEzif75WsDZf6yv5Q$TWcWeZ6UBW7wRxBm95YPa5Ozgafjxf/3NO0BDEjuMYE=",
+            "first_name": "Doge",
+            "last_name": "Shiba Inu",
+            "email": "doge.shiba@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "ALUMNO",
+            "rut": "24.756.477-2",
+            "telefono": "+56939968745",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 108,
+        "fields": {
+            "username": "cheems.bonk",
+            "password": "pbkdf2_sha256$1500000$gAMTEU0I1qpERBON2KNYhE$AdMMDC+P8km28YynLjp5UJd31N5W2kUqA51oFgaOZjA=",
+            "first_name": "Cheems",
+            "last_name": "Bonk",
+            "email": "cheems.bonk@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "ALUMNO",
+            "rut": "24.894.388-2",
+            "telefono": "+56966453983",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 109,
+        "fields": {
+            "username": "pepe.rana",
+            "password": "pbkdf2_sha256$1500000$Pi39JKJXP09anBVeJJoEQy$LI+t5m6p9Zc6IO+bVtlPu+uuFOiCw4fdTep62tlqWBI=",
+            "first_name": "Pepe",
+            "last_name": "The Frog",
+            "email": "pepe.rana@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "ALUMNO",
+            "rut": "25.032.299-2",
+            "telefono": "+56983526008",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 110,
+        "fields": {
+            "username": "wojak.feels",
+            "password": "pbkdf2_sha256$1500000$bHKeo4tdGATJ3aOHTOCOgZ$+1lC6b/pcetr/y+5UR8prOooXqDRhMwWMEi03iqNGRA=",
+            "first_name": "Wojak",
+            "last_name": "Feels Guy",
+            "email": "wojak.feels@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "ALUMNO",
+            "rut": "25.170.210-1",
+            "telefono": "+56988721495",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 111,
+        "fields": {
+            "username": "nyan.cat",
+            "password": "pbkdf2_sha256$1500000$xERoUBQ9l2HHVUUITDmIYg$x9+x48DQKfjX7q1EUpY4NlJ4q74/J1Og1LPPYdJcBQM=",
+            "first_name": "Nyan",
+            "last_name": "Cat Arcoíris",
+            "email": "nyan.cat@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "ALUMNO",
+            "rut": "25.308.121-K",
+            "telefono": "+56942203407",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 112,
+        "fields": {
+            "username": "troll.face",
+            "password": "pbkdf2_sha256$1500000$3p05RCTtwdaOrgh3J7VVQY$6St9a7g76aXm0zo0K+jw7QPGSNIWGiCfGCbNpumygcQ=",
+            "first_name": "Trollface",
+            "last_name": "Problem",
+            "email": "troll.face@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "ALUMNO",
+            "rut": "25.446.032-K",
+            "telefono": "+56992437103",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 113,
+        "fields": {
+            "username": "big.chungus",
+            "password": "pbkdf2_sha256$1500000$CK2YT7A6UxCq1jpRNehE63$wF3aotkj88gFHp8luYyK4ZBIMTnsYW1Xg+gygf4mqHQ=",
+            "first_name": "Big",
+            "last_name": "Chungus",
+            "email": "big.chungus@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "ALUMNO",
+            "rut": "25.583.943-8",
+            "telefono": "+56924862807",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 114,
+        "fields": {
+            "username": "brian.badluck",
+            "password": "pbkdf2_sha256$1500000$yS6XFOjwMvrkWL2lDwYTM5$smQ952MCSA5PBcYGJ4RAgdf4rh4VCMmNkxuw+6Y/lMw=",
+            "first_name": "Brian",
+            "last_name": "Bad Luck",
+            "email": "brian.badluck@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "ALUMNO",
+            "rut": "25.721.854-6",
+            "telefono": "+56923160265",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 115,
+        "fields": {
+            "username": "success.kid",
+            "password": "pbkdf2_sha256$1500000$6GSC7X14qKdozFDcPNH2sX$4WBRW3shMvfsINSRO1qSNRK8GQPJwdiDa9lF/mqeGiw=",
+            "first_name": "Success",
+            "last_name": "Kid",
+            "email": "success.kid@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "ALUMNO",
+            "rut": "25.859.765-6",
+            "telefono": "+56911542004",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 116,
+        "fields": {
+            "username": "karen.gerente",
+            "password": "pbkdf2_sha256$1500000$3zH86KoXmJAzsVozTwCnCV$WWM90BEsgavHL5hUlA6bIQuqyda0Dxj5cL2zF7EWAQo=",
+            "first_name": "Karen",
+            "last_name": "Quiero al Gerente",
+            "email": "karen.gerente@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "ALUMNO",
+            "rut": "25.997.676-6",
+            "telefono": "+56952175656",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 117,
+        "fields": {
+            "username": "rick.roll",
+            "password": "pbkdf2_sha256$1500000$SiR4inOiW92rTvNKrReNup$pRboq4E7DZHgOcfV1Xc56pOTZSxpMpwWlyfDgT8x9uA=",
+            "first_name": "Rick",
+            "last_name": "Never Gonna Give You Up",
+            "email": "rick.roll@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "ALUMNO",
+            "rut": "26.135.587-6",
+            "telefono": "+56963313617",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.usuario",
+        "pk": 118,
+        "fields": {
+            "username": "ugandan.knuckles",
+            "password": "pbkdf2_sha256$1500000$HTSXwK4ql67TZr8itQQVLi$GIyQA2DPjdS/5izl9sy0cUCHjHzsdjcVkEe9IvbVsdo=",
+            "first_name": "Ugandan",
+            "last_name": "Knuckles",
+            "email": "ugandan.knuckles@escuela.cl",
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false,
+            "date_joined": "2026-03-01T08:00:00-03:00",
+            "rol": "ALUMNO",
+            "rut": "26.273.498-6",
+            "telefono": "+56956661846",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    }
+]

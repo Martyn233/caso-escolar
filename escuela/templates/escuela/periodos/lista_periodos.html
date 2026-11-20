@@ -1,0 +1,36 @@
+{% extends 'escuela/base_gestion.html' %}
+
+{% block title %}Listado de Periodos{% endblock %}
+
+{% block gestion %}
+<h3>Listado de Periodos Académicos</h3>
+<br>
+
+<a href="{% url 'crear_periodo' %}" class="btn btn-primary">Agregar Periodo</a>
+<br>
+<br>
+
+<table class="table table-hover tabla-datos">
+    <thead class="table-dark">
+        <tr>
+            <th>Id</th>
+            <th>Año</th>
+            <th>Semestre</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for periodo in object_list %}
+        <tr>
+            <td>{{ periodo.id }}</td>
+            <td>{{ periodo.anio }}</td>
+            <td>{{ periodo.semestre }}</td>
+            <td>{% if periodo.activo %}Activo{% else %}Cerrado{% endif %}</td>
+            {% include 'escuela/compartido/acciones.html' with editar='editar_periodo' eliminar='eliminar_periodo' detalle='detalle_periodo' pk=periodo.pk %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

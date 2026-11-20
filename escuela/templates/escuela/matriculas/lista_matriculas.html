@@ -1,0 +1,38 @@
+{% extends 'escuela/base_gestion.html' %}
+
+{% block title %}Listado de Matrículas{% endblock %}
+
+{% block gestion %}
+<h3>Listado de Matrículas</h3>
+<br>
+
+<a href="{% url 'crear_matricula' %}" class="btn btn-primary">Agregar Matrícula</a>
+<br>
+<br>
+
+<table class="table table-hover tabla-datos">
+    <thead class="table-dark">
+        <tr>
+            <th>Id</th>
+            <th>Alumno</th>
+            <th>Curso</th>
+            <th>Estado</th>
+            <th>Fecha Inscripción</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for matricula in object_list %}
+        <tr>
+            <td>{{ matricula.id }}</td>
+            <td>{{ matricula.alumno.usuario.get_full_name|default:matricula.alumno.usuario.username }}</td>
+            <td>{{ matricula.curso }}</td>
+            <td>{{ matricula.get_estado_display }}</td>
+            <td>{{ matricula.fecha_inscripcion }}</td>
+            {% include 'escuela/compartido/acciones.html' with editar='editar_matricula' eliminar='eliminar_matricula' detalle='detalle_matricula' pk=matricula.pk %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

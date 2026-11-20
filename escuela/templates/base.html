@@ -9,15 +9,34 @@
 
     <title>{% block title %}Portal Escolar{% endblock %}</title>
 
+    <!-- Fuente Inter (pesos 400 a 900) para todo el sitio -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&display=swap">
+
     <link rel="stylesheet" href="{% static 'css/bootstrap.css' %}">
+    <link rel="stylesheet" href="{% static 'css/datatables.css' %}">
+
+    <style>
+        /* Bootstrap toma la fuente de esta variable: así las pantallas del CRUD también usan Inter */
+        :root {
+            --bs-body-font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
 
     <script src="{% static 'js/bootstrap.bundle.js' %}"></script>
+    <script src="{% static 'js/jquery_v4.0.0.js' %}"></script>
+    <script src="{% static 'js/datatables.js' %}"></script>
 
     {% block estilos %}{% endblock %}
 </head>
 
 <body>
     {% block content %}
+    {% endblock %}
+
+    {% block scripts_pie %}
     {% endblock %}
 </body>
 

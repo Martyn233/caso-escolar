@@ -1,0 +1,57 @@
+[
+    {
+        "model": "escuela.docente",
+        "pk": 1,
+        "fields": {
+            "usuario": 102,
+            "especialidad": "Matemáticas",
+            "fecha_contratacion": "2015-03-01",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.docente",
+        "pk": 2,
+        "fields": {
+            "usuario": 103,
+            "especialidad": "Lenguaje y Comunicación",
+            "fecha_contratacion": "2018-03-01",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.docente",
+        "pk": 3,
+        "fields": {
+            "usuario": 104,
+            "especialidad": "Educación Física",
+            "fecha_contratacion": "2020-03-01",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.docente",
+        "pk": 4,
+        "fields": {
+            "usuario": 105,
+            "especialidad": "Historia y Economía",
+            "fecha_contratacion": "2019-08-01",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.docente",
+        "pk": 5,
+        "fields": {
+            "usuario": 106,
+            "especialidad": "Ciencias Naturales",
+            "fecha_contratacion": "2017-03-01",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    }
+]

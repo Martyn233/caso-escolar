@@ -1,0 +1,57 @@
+[
+    {
+        "model": "escuela.asignatura",
+        "pk": 1,
+        "fields": {
+            "codigo": "MAT-101",
+            "nombre": "Matemáticas",
+            "descripcion": "Álgebra, geometría y cómo calcular cuánto falta para el recreo.",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asignatura",
+        "pk": 2,
+        "fields": {
+            "codigo": "LEN-101",
+            "nombre": "Lenguaje y Comunicación",
+            "descripcion": "Comprensión lectora y redacción sin abreviar \"xd\".",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asignatura",
+        "pk": 3,
+        "fields": {
+            "codigo": "EFI-101",
+            "nombre": "Educación Física",
+            "descripcion": "Deporte, vida sana y la postura Gigachad.",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asignatura",
+        "pk": 4,
+        "fields": {
+            "codigo": "HIS-101",
+            "nombre": "Historia y Economía",
+            "descripcion": "Historia de Chile y por qué las acciones suben (stonks).",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asignatura",
+        "pk": 5,
+        "fields": {
+            "codigo": "CIE-101",
+            "nombre": "Ciencias Naturales",
+            "descripcion": "Biología, ecosistemas y la vida en el pantano.",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    }
+]

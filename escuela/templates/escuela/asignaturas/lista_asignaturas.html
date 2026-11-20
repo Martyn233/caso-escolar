@@ -1,0 +1,36 @@
+{% extends 'escuela/base_gestion.html' %}
+
+{% block title %}Listado de Asignaturas{% endblock %}
+
+{% block gestion %}
+<h3>Listado de Asignaturas</h3>
+<br>
+
+<a href="{% url 'crear_asignatura' %}" class="btn btn-primary">Agregar Asignatura</a>
+<br>
+<br>
+
+<table class="table table-hover tabla-datos">
+    <thead class="table-dark">
+        <tr>
+            <th>Id</th>
+            <th>Código</th>
+            <th>Nombre</th>
+            <th>Descripción</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for asignatura in object_list %}
+        <tr>
+            <td>{{ asignatura.id }}</td>
+            <td>{{ asignatura.codigo }}</td>
+            <td>{{ asignatura.nombre }}</td>
+            <td>{{ asignatura.descripcion|default:'--'|truncatechars:60 }}</td>
+            {% include 'escuela/compartido/acciones.html' with editar='editar_asignatura' eliminar='eliminar_asignatura' detalle='detalle_asignatura' pk=asignatura.pk %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

@@ -1,0 +1,36 @@
+{% extends 'escuela/base_gestion.html' %}
+
+{% block title %}Auditoría{% endblock %}
+
+{% block gestion %}
+<h3>Registro de Auditoría</h3>
+<p class="text-muted">Bitácora de cambios del sistema. Es de solo lectura.</p>
+
+<table class="table table-hover tabla-datos">
+    <thead class="table-dark">
+        <tr>
+            <th>Id</th>
+            <th>Fecha</th>
+            <th>Responsable</th>
+            <th>Evento</th>
+            <th>Entidad</th>
+            <th>Id Registro</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for registro in object_list %}
+        <tr>
+            <td>{{ registro.id }}</td>
+            <td>{{ registro.created_at }}</td>
+            <td>{{ registro.usuario_responsable.get_full_name|default:registro.usuario_responsable.username }}</td>
+            <td>{{ registro.tipo_evento }}</td>
+            <td>{{ registro.entidad_afectada }}</td>
+            <td>{{ registro.id_registro }}</td>
+            {% include 'escuela/compartido/acciones.html' with detalle='detalle_auditoria' pk=registro.pk %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

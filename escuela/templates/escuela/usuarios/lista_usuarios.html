@@ -1,0 +1,42 @@
+{% extends 'escuela/base_gestion.html' %}
+
+{% block title %}Listado de Usuarios{% endblock %}
+
+{% block gestion %}
+<h3>Listado de Usuarios</h3>
+<br>
+
+<a href="{% url 'crear_usuario' %}" class="btn btn-primary">Agregar Usuario</a>
+<br>
+<br>
+
+<table class="table table-hover tabla-datos">
+    <thead class="table-dark">
+        <tr>
+            <th>Id</th>
+            <th>Usuario</th>
+            <th>Nombre</th>
+            <th>Correo</th>
+            <th>RUT</th>
+            <th>Rol</th>
+            <th>Activo</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for usuario in object_list %}
+        <tr>
+            <td>{{ usuario.id }}</td>
+            <td>{{ usuario.username }}</td>
+            <td>{{ usuario.get_full_name|default:'--' }}</td>
+            <td>{{ usuario.email|default:'--' }}</td>
+            <td>{{ usuario.rut|default:'--' }}</td>
+            <td>{{ usuario.get_rol_display }}</td>
+            <td>{% if usuario.is_active %}Activo{% else %}Inactivo{% endif %}</td>
+            {% include 'escuela/compartido/acciones.html' with editar='editar_usuario' eliminar='eliminar_usuario' detalle='detalle_usuario' pk=usuario.pk %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

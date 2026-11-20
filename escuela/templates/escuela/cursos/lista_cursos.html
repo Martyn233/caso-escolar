@@ -1,0 +1,36 @@
+{% extends 'escuela/base_gestion.html' %}
+
+{% block title %}Listado de Cursos{% endblock %}
+
+{% block gestion %}
+<h3>Listado de Cursos</h3>
+<br>
+
+<a href="{% url 'crear_curso' %}" class="btn btn-primary">Agregar Curso</a>
+<br>
+<br>
+
+<table class="table table-hover tabla-datos">
+    <thead class="table-dark">
+        <tr>
+            <th>Id</th>
+            <th>Nombre</th>
+            <th>Periodo</th>
+            <th>Docente Jefe</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for curso in object_list %}
+        <tr>
+            <td>{{ curso.id }}</td>
+            <td>{{ curso.nombre }}</td>
+            <td>{{ curso.periodo }}</td>
+            <td>{{ curso.docente_jefe.usuario.get_full_name|default:curso.docente_jefe.usuario.username }}</td>
+            {% include 'escuela/compartido/acciones.html' with editar='editar_curso' eliminar='eliminar_curso' detalle='detalle_curso' pk=curso.pk %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

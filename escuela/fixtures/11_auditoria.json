@@ -1,0 +1,54 @@
+[
+    {
+        "model": "escuela.registroauditoria",
+        "pk": 1,
+        "fields": {
+            "usuario_responsable": 101,
+            "entidad_afectada": "Matricula",
+            "id_registro": 12,
+            "tipo_evento": "ACTUALIZAR",
+            "descripcion": "Matrícula de Ugandan Knuckles cambiada a RETIRADA: \"do you know da wae\" a otro colegio.",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.registroauditoria",
+        "pk": 2,
+        "fields": {
+            "usuario_responsable": 101,
+            "entidad_afectada": "Calificacion",
+            "id_registro": 1,
+            "tipo_evento": "CREAR",
+            "descripcion": "Carga inicial de notas del segundo semestre.",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.registroauditoria",
+        "pk": 3,
+        "fields": {
+            "usuario_responsable": 101,
+            "entidad_afectada": "Curso",
+            "id_registro": 1,
+            "tipo_evento": "CREAR",
+            "descripcion": "Creación del 7° Básico A con Harold como profesor jefe.",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.registroauditoria",
+        "pk": 4,
+        "fields": {
+            "usuario_responsable": 101,
+            "entidad_afectada": "Asistencia",
+            "id_registro": 1,
+            "tipo_evento": "CREAR",
+            "descripcion": "Registro de asistencia de agosto. Todo bien. This is fine. 🔥",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    }
+]

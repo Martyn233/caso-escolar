@@ -1,0 +1,1562 @@
+[
+    {
+        "model": "escuela.asistencia",
+        "pk": 1,
+        "fields": {
+            "clase": 1,
+            "alumno": 1,
+            "fecha": "2026-08-03",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 2,
+        "fields": {
+            "clase": 1,
+            "alumno": 1,
+            "fecha": "2026-08-04",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 3,
+        "fields": {
+            "clase": 1,
+            "alumno": 1,
+            "fecha": "2026-08-05",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 4,
+        "fields": {
+            "clase": 1,
+            "alumno": 1,
+            "fecha": "2026-08-06",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 5,
+        "fields": {
+            "clase": 1,
+            "alumno": 1,
+            "fecha": "2026-08-07",
+            "presente": false,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 6,
+        "fields": {
+            "clase": 1,
+            "alumno": 1,
+            "fecha": "2026-08-10",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 7,
+        "fields": {
+            "clase": 1,
+            "alumno": 1,
+            "fecha": "2026-08-11",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 8,
+        "fields": {
+            "clase": 1,
+            "alumno": 1,
+            "fecha": "2026-08-12",
+            "presente": false,
+            "justificado": true,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 9,
+        "fields": {
+            "clase": 1,
+            "alumno": 1,
+            "fecha": "2026-08-13",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 10,
+        "fields": {
+            "clase": 1,
+            "alumno": 1,
+            "fecha": "2026-08-14",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 11,
+        "fields": {
+            "clase": 1,
+            "alumno": 2,
+            "fecha": "2026-08-03",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 12,
+        "fields": {
+            "clase": 1,
+            "alumno": 2,
+            "fecha": "2026-08-04",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 13,
+        "fields": {
+            "clase": 1,
+            "alumno": 2,
+            "fecha": "2026-08-05",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 14,
+        "fields": {
+            "clase": 1,
+            "alumno": 2,
+            "fecha": "2026-08-06",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 15,
+        "fields": {
+            "clase": 1,
+            "alumno": 2,
+            "fecha": "2026-08-07",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 16,
+        "fields": {
+            "clase": 1,
+            "alumno": 2,
+            "fecha": "2026-08-10",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 17,
+        "fields": {
+            "clase": 1,
+            "alumno": 2,
+            "fecha": "2026-08-11",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 18,
+        "fields": {
+            "clase": 1,
+            "alumno": 2,
+            "fecha": "2026-08-12",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 19,
+        "fields": {
+            "clase": 1,
+            "alumno": 2,
+            "fecha": "2026-08-13",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 20,
+        "fields": {
+            "clase": 1,
+            "alumno": 2,
+            "fecha": "2026-08-14",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 21,
+        "fields": {
+            "clase": 1,
+            "alumno": 3,
+            "fecha": "2026-08-03",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 22,
+        "fields": {
+            "clase": 1,
+            "alumno": 3,
+            "fecha": "2026-08-04",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 23,
+        "fields": {
+            "clase": 1,
+            "alumno": 3,
+            "fecha": "2026-08-05",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 24,
+        "fields": {
+            "clase": 1,
+            "alumno": 3,
+            "fecha": "2026-08-06",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 25,
+        "fields": {
+            "clase": 1,
+            "alumno": 3,
+            "fecha": "2026-08-07",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 26,
+        "fields": {
+            "clase": 1,
+            "alumno": 3,
+            "fecha": "2026-08-10",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 27,
+        "fields": {
+            "clase": 1,
+            "alumno": 3,
+            "fecha": "2026-08-11",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 28,
+        "fields": {
+            "clase": 1,
+            "alumno": 3,
+            "fecha": "2026-08-12",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 29,
+        "fields": {
+            "clase": 1,
+            "alumno": 3,
+            "fecha": "2026-08-13",
+            "presente": false,
+            "justificado": true,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 30,
+        "fields": {
+            "clase": 1,
+            "alumno": 3,
+            "fecha": "2026-08-14",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 31,
+        "fields": {
+            "clase": 1,
+            "alumno": 4,
+            "fecha": "2026-08-03",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 32,
+        "fields": {
+            "clase": 1,
+            "alumno": 4,
+            "fecha": "2026-08-04",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 33,
+        "fields": {
+            "clase": 1,
+            "alumno": 4,
+            "fecha": "2026-08-05",
+            "presente": false,
+            "justificado": true,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 34,
+        "fields": {
+            "clase": 1,
+            "alumno": 4,
+            "fecha": "2026-08-06",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 35,
+        "fields": {
+            "clase": 1,
+            "alumno": 4,
+            "fecha": "2026-08-07",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 36,
+        "fields": {
+            "clase": 1,
+            "alumno": 4,
+            "fecha": "2026-08-10",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 37,
+        "fields": {
+            "clase": 1,
+            "alumno": 4,
+            "fecha": "2026-08-11",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 38,
+        "fields": {
+            "clase": 1,
+            "alumno": 4,
+            "fecha": "2026-08-12",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 39,
+        "fields": {
+            "clase": 1,
+            "alumno": 4,
+            "fecha": "2026-08-13",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 40,
+        "fields": {
+            "clase": 1,
+            "alumno": 4,
+            "fecha": "2026-08-14",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 41,
+        "fields": {
+            "clase": 1,
+            "alumno": 5,
+            "fecha": "2026-08-03",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 42,
+        "fields": {
+            "clase": 1,
+            "alumno": 5,
+            "fecha": "2026-08-04",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 43,
+        "fields": {
+            "clase": 1,
+            "alumno": 5,
+            "fecha": "2026-08-05",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 44,
+        "fields": {
+            "clase": 1,
+            "alumno": 5,
+            "fecha": "2026-08-06",
+            "presente": false,
+            "justificado": true,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 45,
+        "fields": {
+            "clase": 1,
+            "alumno": 5,
+            "fecha": "2026-08-07",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 46,
+        "fields": {
+            "clase": 1,
+            "alumno": 5,
+            "fecha": "2026-08-10",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 47,
+        "fields": {
+            "clase": 1,
+            "alumno": 5,
+            "fecha": "2026-08-11",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 48,
+        "fields": {
+            "clase": 1,
+            "alumno": 5,
+            "fecha": "2026-08-12",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 49,
+        "fields": {
+            "clase": 1,
+            "alumno": 5,
+            "fecha": "2026-08-13",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 50,
+        "fields": {
+            "clase": 1,
+            "alumno": 5,
+            "fecha": "2026-08-14",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 51,
+        "fields": {
+            "clase": 1,
+            "alumno": 6,
+            "fecha": "2026-08-03",
+            "presente": false,
+            "justificado": true,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 52,
+        "fields": {
+            "clase": 1,
+            "alumno": 6,
+            "fecha": "2026-08-04",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 53,
+        "fields": {
+            "clase": 1,
+            "alumno": 6,
+            "fecha": "2026-08-05",
+            "presente": false,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 54,
+        "fields": {
+            "clase": 1,
+            "alumno": 6,
+            "fecha": "2026-08-06",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 55,
+        "fields": {
+            "clase": 1,
+            "alumno": 6,
+            "fecha": "2026-08-07",
+            "presente": false,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 56,
+        "fields": {
+            "clase": 1,
+            "alumno": 6,
+            "fecha": "2026-08-10",
+            "presente": false,
+            "justificado": true,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 57,
+        "fields": {
+            "clase": 1,
+            "alumno": 6,
+            "fecha": "2026-08-11",
+            "presente": false,
+            "justificado": true,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 58,
+        "fields": {
+            "clase": 1,
+            "alumno": 6,
+            "fecha": "2026-08-12",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 59,
+        "fields": {
+            "clase": 1,
+            "alumno": 6,
+            "fecha": "2026-08-13",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 60,
+        "fields": {
+            "clase": 1,
+            "alumno": 6,
+            "fecha": "2026-08-14",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 61,
+        "fields": {
+            "clase": 6,
+            "alumno": 7,
+            "fecha": "2026-08-03",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 62,
+        "fields": {
+            "clase": 6,
+            "alumno": 7,
+            "fecha": "2026-08-04",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 63,
+        "fields": {
+            "clase": 6,
+            "alumno": 7,
+            "fecha": "2026-08-05",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 64,
+        "fields": {
+            "clase": 6,
+            "alumno": 7,
+            "fecha": "2026-08-06",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 65,
+        "fields": {
+            "clase": 6,
+            "alumno": 7,
+            "fecha": "2026-08-07",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 66,
+        "fields": {
+            "clase": 6,
+            "alumno": 7,
+            "fecha": "2026-08-10",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 67,
+        "fields": {
+            "clase": 6,
+            "alumno": 7,
+            "fecha": "2026-08-11",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 68,
+        "fields": {
+            "clase": 6,
+            "alumno": 7,
+            "fecha": "2026-08-12",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 69,
+        "fields": {
+            "clase": 6,
+            "alumno": 7,
+            "fecha": "2026-08-13",
+            "presente": false,
+            "justificado": true,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 70,
+        "fields": {
+            "clase": 6,
+            "alumno": 7,
+            "fecha": "2026-08-14",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 71,
+        "fields": {
+            "clase": 6,
+            "alumno": 8,
+            "fecha": "2026-08-03",
+            "presente": false,
+            "justificado": true,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 72,
+        "fields": {
+            "clase": 6,
+            "alumno": 8,
+            "fecha": "2026-08-04",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 73,
+        "fields": {
+            "clase": 6,
+            "alumno": 8,
+            "fecha": "2026-08-05",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 74,
+        "fields": {
+            "clase": 6,
+            "alumno": 8,
+            "fecha": "2026-08-06",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 75,
+        "fields": {
+            "clase": 6,
+            "alumno": 8,
+            "fecha": "2026-08-07",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 76,
+        "fields": {
+            "clase": 6,
+            "alumno": 8,
+            "fecha": "2026-08-10",
+            "presente": false,
+            "justificado": true,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 77,
+        "fields": {
+            "clase": 6,
+            "alumno": 8,
+            "fecha": "2026-08-11",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 78,
+        "fields": {
+            "clase": 6,
+            "alumno": 8,
+            "fecha": "2026-08-12",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 79,
+        "fields": {
+            "clase": 6,
+            "alumno": 8,
+            "fecha": "2026-08-13",
+            "presente": false,
+            "justificado": true,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 80,
+        "fields": {
+            "clase": 6,
+            "alumno": 8,
+            "fecha": "2026-08-14",
+            "presente": false,
+            "justificado": true,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 81,
+        "fields": {
+            "clase": 6,
+            "alumno": 9,
+            "fecha": "2026-08-03",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 82,
+        "fields": {
+            "clase": 6,
+            "alumno": 9,
+            "fecha": "2026-08-04",
+            "presente": false,
+            "justificado": true,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 83,
+        "fields": {
+            "clase": 6,
+            "alumno": 9,
+            "fecha": "2026-08-05",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 84,
+        "fields": {
+            "clase": 6,
+            "alumno": 9,
+            "fecha": "2026-08-06",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 85,
+        "fields": {
+            "clase": 6,
+            "alumno": 9,
+            "fecha": "2026-08-07",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 86,
+        "fields": {
+            "clase": 6,
+            "alumno": 9,
+            "fecha": "2026-08-10",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 87,
+        "fields": {
+            "clase": 6,
+            "alumno": 9,
+            "fecha": "2026-08-11",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 88,
+        "fields": {
+            "clase": 6,
+            "alumno": 9,
+            "fecha": "2026-08-12",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 89,
+        "fields": {
+            "clase": 6,
+            "alumno": 9,
+            "fecha": "2026-08-13",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 90,
+        "fields": {
+            "clase": 6,
+            "alumno": 9,
+            "fecha": "2026-08-14",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 91,
+        "fields": {
+            "clase": 6,
+            "alumno": 10,
+            "fecha": "2026-08-03",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 92,
+        "fields": {
+            "clase": 6,
+            "alumno": 10,
+            "fecha": "2026-08-04",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 93,
+        "fields": {
+            "clase": 6,
+            "alumno": 10,
+            "fecha": "2026-08-05",
+            "presente": false,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 94,
+        "fields": {
+            "clase": 6,
+            "alumno": 10,
+            "fecha": "2026-08-06",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 95,
+        "fields": {
+            "clase": 6,
+            "alumno": 10,
+            "fecha": "2026-08-07",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 96,
+        "fields": {
+            "clase": 6,
+            "alumno": 10,
+            "fecha": "2026-08-10",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 97,
+        "fields": {
+            "clase": 6,
+            "alumno": 10,
+            "fecha": "2026-08-11",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 98,
+        "fields": {
+            "clase": 6,
+            "alumno": 10,
+            "fecha": "2026-08-12",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 99,
+        "fields": {
+            "clase": 6,
+            "alumno": 10,
+            "fecha": "2026-08-13",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 100,
+        "fields": {
+            "clase": 6,
+            "alumno": 10,
+            "fecha": "2026-08-14",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 101,
+        "fields": {
+            "clase": 6,
+            "alumno": 11,
+            "fecha": "2026-08-03",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 102,
+        "fields": {
+            "clase": 6,
+            "alumno": 11,
+            "fecha": "2026-08-04",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 103,
+        "fields": {
+            "clase": 6,
+            "alumno": 11,
+            "fecha": "2026-08-05",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 104,
+        "fields": {
+            "clase": 6,
+            "alumno": 11,
+            "fecha": "2026-08-06",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 105,
+        "fields": {
+            "clase": 6,
+            "alumno": 11,
+            "fecha": "2026-08-07",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 106,
+        "fields": {
+            "clase": 6,
+            "alumno": 11,
+            "fecha": "2026-08-10",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 107,
+        "fields": {
+            "clase": 6,
+            "alumno": 11,
+            "fecha": "2026-08-11",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 108,
+        "fields": {
+            "clase": 6,
+            "alumno": 11,
+            "fecha": "2026-08-12",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 109,
+        "fields": {
+            "clase": 6,
+            "alumno": 11,
+            "fecha": "2026-08-13",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 110,
+        "fields": {
+            "clase": 6,
+            "alumno": 11,
+            "fecha": "2026-08-14",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 111,
+        "fields": {
+            "clase": 6,
+            "alumno": 12,
+            "fecha": "2026-08-03",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 112,
+        "fields": {
+            "clase": 6,
+            "alumno": 12,
+            "fecha": "2026-08-04",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 113,
+        "fields": {
+            "clase": 6,
+            "alumno": 12,
+            "fecha": "2026-08-05",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 114,
+        "fields": {
+            "clase": 6,
+            "alumno": 12,
+            "fecha": "2026-08-06",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 115,
+        "fields": {
+            "clase": 6,
+            "alumno": 12,
+            "fecha": "2026-08-07",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 116,
+        "fields": {
+            "clase": 6,
+            "alumno": 12,
+            "fecha": "2026-08-10",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 117,
+        "fields": {
+            "clase": 6,
+            "alumno": 12,
+            "fecha": "2026-08-11",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 118,
+        "fields": {
+            "clase": 6,
+            "alumno": 12,
+            "fecha": "2026-08-12",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 119,
+        "fields": {
+            "clase": 6,
+            "alumno": 12,
+            "fecha": "2026-08-13",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.asistencia",
+        "pk": 120,
+        "fields": {
+            "clase": 6,
+            "alumno": 12,
+            "fecha": "2026-08-14",
+            "presente": true,
+            "justificado": false,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    }
+]

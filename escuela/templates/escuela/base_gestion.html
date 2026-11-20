@@ -1,0 +1,218 @@
+{% extends 'base.html' %}
+
+{% comment %}
+    Plantilla base de las páginas del CRUD manual: agrega la barra de navegación,
+    los mensajes de éxito/error y activa DataTables en las tablas con clase "tabla-datos".
+    La página de inicio y la 404 no la usan porque tienen su propio diseño.
+{% endcomment %}
+
+{% block estilos %}
+<style>
+    /* =========================
+       COLORES DEL PORTAL (ver DESIGN.md)
+       Reemplazan el azul de fábrica de Bootstrap por la tinta índigo de la portada.
+       Se usa el índigo profundo (#4f46e5) porque con texto blanco cumple el contraste mínimo (6.3:1).
+    ========================= */
+    :root {
+        --pizarra-noche: #0f172a;
+        --pizarra-crepusculo: #1e293b;
+        --tinta: #4f46e5;
+        --tinta-hover: #4338ca;
+        --tinta-activa: #3730a3;
+        --tinta-suave: #c7d2fe;
+        --violeta-claro: #a78bfa;
+
+        --bs-primary: var(--tinta);
+        --bs-primary-rgb: 79, 70, 229;
+        --bs-link-color: var(--tinta);
+        --bs-link-color-rgb: 79, 70, 229;
+        --bs-link-hover-color: var(--tinta-hover);
+        --bs-link-hover-color-rgb: 67, 56, 202;
+        --bs-focus-ring-color: rgba(79, 70, 229, 0.25);
+        accent-color: var(--tinta);
+    }
+
+    ::selection {
+        background: var(--tinta-suave);
+        color: #1e1b4b;
+    }
+
+    /* Botones */
+    .btn-primary {
+        --bs-btn-bg: var(--tinta);
+        --bs-btn-border-color: var(--tinta);
+        --bs-btn-hover-bg: var(--tinta-hover);
+        --bs-btn-hover-border-color: var(--tinta-hover);
+        --bs-btn-active-bg: var(--tinta-activa);
+        --bs-btn-active-border-color: var(--tinta-activa);
+        --bs-btn-disabled-bg: var(--tinta);
+        --bs-btn-disabled-border-color: var(--tinta);
+        --bs-btn-focus-shadow-rgb: 79, 70, 229;
+    }
+
+    /* Campos de formulario: foco y casillas marcadas */
+    .form-control:focus,
+    .form-select:focus,
+    .form-check-input:focus {
+        border-color: #a5b4fc;
+        box-shadow: 0 0 0 0.25rem rgba(79, 70, 229, 0.25);
+    }
+
+    .form-check-input:checked {
+        background-color: var(--tinta);
+        border-color: var(--tinta);
+    }
+
+    /* Paginación de DataTables */
+    .pagination {
+        --bs-pagination-color: var(--tinta);
+        --bs-pagination-hover-color: var(--tinta-hover);
+        --bs-pagination-focus-color: var(--tinta-hover);
+        --bs-pagination-focus-box-shadow: 0 0 0 0.25rem rgba(79, 70, 229, 0.25);
+        --bs-pagination-active-bg: var(--tinta);
+        --bs-pagination-active-border-color: var(--tinta);
+    }
+
+    /* Barra de navegación en pizarra, como la portada */
+    .barra-gestion {
+        background-color: var(--pizarra-noche);
+        border-bottom: 1px solid var(--pizarra-crepusculo);
+        --bs-navbar-color: #cbd5e1;
+        --bs-navbar-hover-color: #ffffff;
+        --bs-navbar-active-color: #ffffff;
+    }
+
+    .barra-gestion .navbar-brand {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-weight: 700;
+    }
+
+    .barra-gestion .navbar-brand svg {
+        color: var(--violeta-claro);
+    }
+
+    /* La sección donde está el usuario queda subrayada en violeta */
+    .barra-gestion .nav-link.active {
+        text-decoration: underline;
+        text-decoration-color: var(--violeta-claro);
+        text-decoration-thickness: 2px;
+        text-underline-offset: 0.5rem;
+    }
+
+    .barra-gestion .dropdown-menu {
+        --bs-dropdown-bg: var(--pizarra-crepusculo);
+        --bs-dropdown-border-color: rgba(255, 255, 255, 0.08);
+        --bs-dropdown-link-color: #e2e8f0;
+        --bs-dropdown-link-hover-bg: rgba(255, 255, 255, 0.08);
+        --bs-dropdown-link-active-bg: var(--tinta);
+    }
+
+    /* Encabezados de tabla en pizarra; los números se alinean en columna */
+    .table-dark {
+        --bs-table-bg: var(--pizarra-noche);
+        --bs-table-border-color: var(--pizarra-crepusculo);
+    }
+
+    .tabla-datos td {
+        font-variant-numeric: tabular-nums;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+{% with ruta=request.path %}
+<nav class="navbar navbar-expand-lg barra-gestion" data-bs-theme="dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="{% url 'bienvenida' %}">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+            Portal Escolar
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+            aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar menú">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle{% if '/escuela/usuarios/' in ruta or '/escuela/alumnos/' in ruta or '/escuela/docentes/' in ruta %} active{% endif %}"
+                        data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Comunidad</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item{% if '/escuela/usuarios/' in ruta %} active" aria-current="page{% endif %}" href="{% url 'listado_usuarios' %}">Usuarios</a>
+                        <a class="dropdown-item{% if '/escuela/alumnos/' in ruta %} active" aria-current="page{% endif %}" href="{% url 'listado_alumnos' %}">Alumnos</a>
+                        <a class="dropdown-item{% if '/escuela/docentes/' in ruta %} active" aria-current="page{% endif %}" href="{% url 'listado_docentes' %}">Docentes</a>
+                    </div>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle{% if '/escuela/periodos/' in ruta or '/escuela/asignaturas/' in ruta or '/escuela/cursos/' in ruta or '/escuela/clases/' in ruta %} active{% endif %}"
+                        data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Académico</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item{% if '/escuela/periodos/' in ruta %} active" aria-current="page{% endif %}" href="{% url 'listado_periodos' %}">Periodos</a>
+                        <a class="dropdown-item{% if '/escuela/asignaturas/' in ruta %} active" aria-current="page{% endif %}" href="{% url 'listado_asignaturas' %}">Asignaturas</a>
+                        <a class="dropdown-item{% if '/escuela/cursos/' in ruta %} active" aria-current="page{% endif %}" href="{% url 'listado_cursos' %}">Cursos</a>
+                        <a class="dropdown-item{% if '/escuela/clases/' in ruta %} active" aria-current="page{% endif %}" href="{% url 'listado_clases' %}">Clases</a>
+                    </div>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle{% if '/escuela/matriculas/' in ruta or '/escuela/calificaciones/' in ruta or '/escuela/asistencias/' in ruta %} active{% endif %}"
+                        data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Seguimiento</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item{% if '/escuela/matriculas/' in ruta %} active" aria-current="page{% endif %}" href="{% url 'listado_matriculas' %}">Matrículas</a>
+                        <a class="dropdown-item{% if '/escuela/calificaciones/' in ruta %} active" aria-current="page{% endif %}" href="{% url 'listado_calificaciones' %}">Calificaciones</a>
+                        <a class="dropdown-item{% if '/escuela/asistencias/' in ruta %} active" aria-current="page{% endif %}" href="{% url 'listado_asistencias' %}">Asistencia</a>
+                    </div>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle{% if '/escuela/auditoria/' in ruta %} active{% endif %}"
+                        data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Sistema</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item{% if '/escuela/auditoria/' in ruta %} active" aria-current="page{% endif %}" href="{% url 'listado_auditoria' %}">Auditoría</a>
+                        <a class="dropdown-item" href="{% url 'admin:index' %}">Panel de administración</a>
+                        <a class="dropdown-item" href="/escuela/">API</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+{% endwith %}
+
+<div class="container min-vh-100 py-4">
+    {% for mensaje in messages %}
+    <div class="alert {% if mensaje.tags == 'error' %}alert-danger{% else %}alert-success{% endif %} alert-dismissible fade show" role="alert">
+        {{ mensaje }}
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+    </div>
+    {% endfor %}
+
+    {% block gestion %}
+    {% endblock %}
+</div>
+{% endblock %}
+
+{% block scripts_pie %}
+<script>
+    window.onload = function () {
+        document.querySelectorAll('table.tabla-datos').forEach(function (tabla) {
+            new DataTable(tabla, {
+                language: {
+                    search: 'Buscar:',
+                    lengthMenu: 'Mostrar _MENU_ registros',
+                    info: 'Mostrando _START_ a _END_ de _TOTAL_ registros',
+                    infoEmpty: 'Sin registros',
+                    infoFiltered: '(filtrado de _MAX_ registros)',
+                    zeroRecords: 'No se encontraron resultados',
+                    emptyTable: 'No se encontraron elementos en la lista.'
+                }
+            });
+        });
+    };
+</script>
+{% endblock %}

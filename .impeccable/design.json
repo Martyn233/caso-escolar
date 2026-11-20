@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-20T12:00:00-03:00",
+  "title": "Design System: Portal Escolar",
+  "extensions": {
+    "colorMeta": {
+      "slate-night": {
+        "role": "neutral",
+        "displayName": "Pizarra Noche",
+        "canonical": "#0f172a",
+        "tonalRamp": [
+          "#020617",
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1"
+        ]
+      },
+      "slate-dusk": {
+        "role": "neutral",
+        "displayName": "Pizarra Crepúsculo",
+        "canonical": "#1e293b",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0"
+        ]
+      },
+      "indigo-ink": {
+        "role": "primary",
+        "displayName": "Tinta Índigo",
+        "canonical": "#6366f1",
+        "tonalRamp": [
+          "#312e81",
+          "#3730a3",
+          "#4338ca",
+          "#4f46e5",
+          "#6366f1",
+          "#818cf8",
+          "#a5b4fc",
+          "#c7d2fe"
+        ]
+      },
+      "indigo-ink-deep": {
+        "role": "primary",
+        "displayName": "Índigo Profundo",
+        "canonical": "#4f46e5",
+        "tonalRamp": [
+          "#1e1b4b",
+          "#312e81",
+          "#3730a3",
+          "#4338ca",
+          "#4f46e5",
+          "#6366f1",
+          "#818cf8",
+          "#a5b4fc"
+        ]
+      },
+      "violet-ink": {
+        "role": "secondary",
+        "displayName": "Tinta Violeta",
+        "canonical": "#8b5cf6",
+        "tonalRamp": [
+          "#4c1d95",
+          "#5b21b6",
+          "#6d28d9",
+          "#7c3aed",
+          "#8b5cf6",
+          "#a78bfa",
+          "#c4b5fd",
+          "#ddd6fe"
+        ]
+      },
+      "violet-ink-deep": {
+        "role": "secondary",
+        "displayName": "Violeta Profundo",
+        "canonical": "#7c3aed",
+        "tonalRamp": [
+          "#2e1065",
+          "#4c1d95",
+          "#5b21b6",
+          "#6d28d9",
+          "#7c3aed",
+          "#8b5cf6",
+          "#a78bfa",
+          "#c4b5fd"
+        ]
+      },
+      "chalk-blue": {
+        "role": "tertiary",
+        "displayName": "Tiza Azul",
+        "canonical": "#3b82f6",
+        "tonalRamp": [
+          "#1e3a8a",
+          "#1e40af",
+          "#1d4ed8",
+          "#2563eb",
+          "#3b82f6",
+          "#60a5fa",
+          "#93c5fd",
+          "#bfdbfe"
+        ]
+      },
+      "chalk-pink": {
+        "role": "tertiary",
+        "displayName": "Tiza Rosa",
+        "canonical": "#ec4899",
+        "tonalRamp": [
+          "#831843",
+          "#9d174d",
+          "#be185d",
+          "#db2777",
+          "#ec4899",
+          "#f472b6",
+          "#f9a8d4",
+          "#fbcfe8"
+        ]
+      },
+      "snow": {
+        "role": "neutral",
+        "displayName": "Nieve",
+        "canonical": "#f8fafc",
+        "tonalRamp": [
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f1f5f9",
+          "#f8fafc",
+          "#ffffff"
+        ]
+      },
+      "silver": {
+        "role": "neutral",
+        "displayName": "Plata",
+        "canonical": "#cbd5e1",
+        "tonalRamp": [
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f1f5f9"
+        ]
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Neblina",
+        "canonical": "#94a3b8",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0"
+        ]
+      },
+      "fog": {
+        "role": "neutral",
+        "displayName": "Niebla",
+        "canonical": "#64748b",
+        "tonalRamp": [
+          "#020617",
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papel",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#495057",
+          "#6c757d",
+          "#adb5bd",
+          "#ced4da",
+          "#dee2e6",
+          "#e9ecef",
+          "#f8f9fa",
+          "#ffffff"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "#212529",
+        "tonalRamp": [
+          "#121416",
+          "#212529",
+          "#343a40",
+          "#495057",
+          "#6c757d",
+          "#adb5bd",
+          "#dee2e6",
+          "#f8f9fa"
+        ]
+      },
+      "state-danger": {
+        "role": "state",
+        "displayName": "Rojo de Alerta",
+        "canonical": "#dc3545",
+        "tonalRamp": [
+          "#2c0b0e",
+          "#58151c",
+          "#842029",
+          "#b02a37",
+          "#dc3545",
+          "#ea868f",
+          "#f1aeb5",
+          "#f8d7da"
+        ]
+      },
+      "state-success": {
+        "role": "state",
+        "displayName": "Verde Presente",
+        "canonical": "#198754",
+        "tonalRamp": [
+          "#051b11",
+          "#0a3622",
+          "#0f5132",
+          "#146c43",
+          "#198754",
+          "#75b798",
+          "#a3cfbb",
+          "#d1e7dd"
+        ]
+      },
+      "state-warning": {
+        "role": "state",
+        "displayName": "Amarillo Justificado",
+        "canonical": "#ffc107",
+        "tonalRamp": [
+          "#332701",
+          "#664d03",
+          "#997404",
+          "#cc9a06",
+          "#ffc107",
+          "#ffda6a",
+          "#ffe69c",
+          "#fff3cd"
+        ]
+      },
+      "state-info": {
+        "role": "state",
+        "displayName": "Celeste Consulta",
+        "canonical": "#0dcaf0",
+        "tonalRamp": [
+          "#032830",
+          "#055160",
+          "#087990",
+          "#0aa2c0",
+          "#0dcaf0",
+          "#6edff6",
+          "#9eeaf9",
+          "#cff4fc"
+        ]
+      },
+      "bootstrap-blue": {
+        "role": "deprecated",
+        "displayName": "Azul de Fábrica (reemplazado; no usar)",
+        "canonical": "#0d6efd",
+        "tonalRamp": [
+          "#031633",
+          "#052c65",
+          "#084298",
+          "#0a58ca",
+          "#0d6efd",
+          "#6ea8fe",
+          "#9ec5fe",
+          "#cfe2ff"
+        ]
+      },
+      "indigo-ink-hover": {
+        "role": "primary",
+        "displayName": "Índigo Hover",
+        "canonical": "#4338ca",
+        "tonalRamp": [
+          "#1e1b4b",
+          "#312e81",
+          "#3730a3",
+          "#4338ca",
+          "#4f46e5",
+          "#6366f1",
+          "#818cf8",
+          "#a5b4fc"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Solo el título de la portada; baja a 2rem en ≤600px."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Título h3 de cada pantalla de trabajo."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Nombre de cada tarjeta de la portada."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Celdas de tabla, formularios y detalles."
+      },
+      "eyebrow": {
+        "displayName": "Eyebrow",
+        "purpose": "Títulos de grupo de la portada, en mayúsculas y violeta."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Botones, enlaces de acción y etiquetas de formulario."
+      }
+    },
+    "shadows": [
+      {
+        "name": "ink-glow-rest",
+        "value": "0 4px 15px rgba(99,102,241,0.3)",
+        "purpose": "Botón primario de la portada en reposo."
+      },
+      {
+        "name": "ink-glow-active",
+        "value": "0 8px 25px rgba(99,102,241,0.5)",
+        "purpose": "Botón primario de la portada al pasar el cursor."
+      },
+      {
+        "name": "card-halo",
+        "value": "0 15px 35px -10px rgba(139,92,246,0.35)",
+        "purpose": "Tarjeta de la portada al pasar el cursor."
+      }
+    ],
+    "motion": [
+      {
+        "name": "hover-standard",
+        "value": "all 0.3s ease",
+        "purpose": "Transiciones de botones y tarjetas de la portada."
+      },
+      {
+        "name": "hover-quick",
+        "value": "all 0.2s ease",
+        "purpose": "Enlaces de las tarjetas."
+      },
+      {
+        "name": "aparecer",
+        "value": "0.8s ease-out; translateY(20px) → 0, opacity 0 → 1",
+        "purpose": "Entrada de la portada, las tarjetas y la 404. Solo en la portada."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "portada-movil",
+        "value": "600px"
+      },
+      {
+        "name": "bootstrap-md",
+        "value": "768px"
+      },
+      {
+        "name": "bootstrap-lg",
+        "value": "992px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón Primario (portada)",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Llamado principal sobre la pizarra: píldora con degradado índigo → violeta.",
+      "html": "<button class=\"ds-btn-primary\">⚙️ Panel de administración</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 0.4rem; padding: 10px 22px; font: 600 0.95rem 'Inter', system-ui, sans-serif; color: #ffffff; background: linear-gradient(to right, #6366f1, #8b5cf6); border: none; border-radius: 50px; box-shadow: 0 4px 15px rgba(99,102,241,0.3); cursor: pointer; transition: all 0.3s ease; } .ds-btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(99,102,241,0.5); } .ds-btn-primary:focus-visible { outline: 2px solid #c4b5fd; outline-offset: 3px; }"
+    },
+    {
+      "name": "Botón Primario (trabajo)",
+      "kind": "button",
+      "refersTo": "button-primary-work",
+      "description": "Acción principal de las pantallas de trabajo: btn-primary de Bootstrap remapeado a Índigo Profundo.",
+      "html": "<button class=\"ds-btn-work\">Agregar Calificación</button>",
+      "css": ".ds-btn-work { padding: 6px 12px; font: 400 1rem 'Inter', system-ui, sans-serif; color: #ffffff; background: #4f46e5; border: 1px solid #4f46e5; border-radius: 6px; cursor: pointer; transition: background-color 0.15s ease; } .ds-btn-work:hover { background: #4338ca; border-color: #4338ca; } .ds-btn-work:active { background: #3730a3; } .ds-btn-work:focus-visible { outline: none; box-shadow: 0 0 0 0.25rem rgba(79,70,229,0.5); }"
+    },
+    {
+      "name": "Botón Secundario (portada)",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Acción alternativa sobre la pizarra: píldora transparente con borde.",
+      "html": "<div class=\"ds-slate\"><button class=\"ds-btn-secondary\">🔗 Explorar la API</button></div>",
+      "css": ".ds-slate { background: linear-gradient(135deg, #0f172a, #1e293b); padding: 24px; } .ds-btn-secondary { padding: 10px 22px; font: 600 0.95rem 'Inter', system-ui, sans-serif; color: #e2e8f0; background: transparent; border: 2px solid rgba(148,163,184,0.3); border-radius: 50px; cursor: pointer; transition: all 0.3s ease; } .ds-btn-secondary:hover { color: #ffffff; border-color: #8b5cf6; background: rgba(139,92,246,0.1); transform: translateY(-2px); } .ds-btn-secondary:focus-visible { outline: 2px solid #c4b5fd; outline-offset: 3px; }"
+    },
+    {
+      "name": "Tarjeta de Sección (portada)",
+      "kind": "card",
+      "refersTo": "card-section",
+      "description": "Entrada a cada entidad: ícono, cifra, título, descripción y enlaces a Gestionar y API.",
+      "html": "<div class=\"ds-slate\"><article class=\"ds-card\"><div class=\"ds-card-top\"><span class=\"ds-tile\">🎒</span><span class=\"ds-count\">12<small>registros</small></span></div><h3>Alumnos</h3><p>Fichas de estudiantes y apoderados</p><div class=\"ds-card-links\"><a class=\"ds-link-main\" href=\"#\">Gestionar</a><a class=\"ds-link-api\" href=\"#\">API</a></div></article></div>",
+      "css": ".ds-slate { background: linear-gradient(135deg, #0f172a, #1e293b); padding: 24px; font-family: 'Inter', system-ui, sans-serif; } .ds-card { max-width: 260px; display: flex; flex-direction: column; padding: 1.4rem; background: rgba(30,41,59,0.5); border: 1px solid rgba(255,255,255,0.06); border-radius: 18px; transition: all 0.3s ease; } .ds-card:hover { transform: translateY(-4px); border-color: rgba(139,92,246,0.4); box-shadow: 0 15px 35px -10px rgba(139,92,246,0.35); } .ds-card-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem; } .ds-tile { width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; background: rgba(139,92,246,0.12); border-radius: 14px; } .ds-count { font-size: 1.6rem; font-weight: 800; color: #f8fafc; text-align: right; line-height: 1; } .ds-count small { display: block; font-size: 0.7rem; font-weight: 500; color: #64748b; margin-top: 0.25rem; } .ds-card h3 { margin: 0 0 0.3rem; font-size: 1.15rem; font-weight: 700; color: #f8fafc; } .ds-card p { margin: 0 0 1.2rem; font-size: 0.9rem; color: #94a3b8; } .ds-card-links { display: flex; gap: 0.5rem; } .ds-card-links a { flex: 1; text-align: center; padding: 8px 0; font-size: 0.85rem; font-weight: 600; border-radius: 10px; text-decoration: none; transition: all 0.2s ease; } .ds-link-main { color: #ffffff; background: rgba(99,102,241,0.85); } .ds-link-main:hover { background: #6366f1; } .ds-link-api { color: #cbd5e1; border: 1px solid rgba(148,163,184,0.3); } .ds-link-api:hover { color: #ffffff; border-color: #8b5cf6; } .ds-card-links a:focus-visible { outline: 2px solid #c4b5fd; outline-offset: 2px; }"
+    },
+    {
+      "name": "Barra de Navegación (trabajo)",
+      "kind": "nav",
+      "refersTo": "navbar",
+      "description": "Navbar en pizarra de las pantallas de trabajo: birrete violeta, marca y la sección activa subrayada.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 10v6M2 10l10-5 10 5-10 5z\"/><path d=\"M6 12v5c3 3 9 3 12 0v-5\"/></svg>Portal Escolar</a><a class=\"ds-nav-link\" href=\"#\">Comunidad ▾</a><a class=\"ds-nav-link\" href=\"#\">Académico ▾</a><a class=\"ds-nav-link ds-active\" href=\"#\">Seguimiento ▾</a><a class=\"ds-nav-link\" href=\"#\">Sistema ▾</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 1rem; padding: 0.5rem 1rem; background: #0f172a; border-bottom: 1px solid #1e293b; font-family: 'Inter', system-ui, sans-serif; } .ds-brand { display: flex; align-items: center; gap: 0.5rem; color: #ffffff; font-size: 1.25rem; font-weight: 700; text-decoration: none; margin-right: 1rem; } .ds-brand svg { color: #a78bfa; } .ds-nav-link { color: #cbd5e1; font-size: 1rem; text-decoration: none; padding: 0.5rem 0; } .ds-nav-link:hover { color: #ffffff; } .ds-active { color: #ffffff; text-decoration: underline; text-decoration-color: #a78bfa; text-decoration-thickness: 2px; text-underline-offset: 0.5rem; } .ds-nav-link:focus-visible { outline: 2px solid #a78bfa; outline-offset: 2px; }"
+    },
+    {
+      "name": "Tabla del Libro de Clases",
+      "kind": "custom",
+      "refersTo": "table-header",
+      "description": "Listado tipo DataTables: encabezado oscuro, nota roja bajo 4.0 y acciones al final.",
+      "html": "<table class=\"ds-table\"><thead><tr><th>Id</th><th>Alumno</th><th>Clase</th><th>Nota</th><th>Acciones</th></tr></thead><tbody><tr><td>1</td><td>Doge Shiba Inu</td><td>Matemáticas - 7° Básico A</td><td class=\"ds-grade\">6,7</td><td><span class=\"ds-act ds-act-edit\">✎</span><span class=\"ds-act ds-act-del\">🗑</span><span class=\"ds-act ds-act-view\">👁</span></td></tr><tr><td>2</td><td>Doge Shiba Inu</td><td>Lenguaje - 7° Básico A</td><td class=\"ds-grade ds-grade-low\">3,8</td><td><span class=\"ds-act ds-act-edit\">✎</span><span class=\"ds-act ds-act-del\">🗑</span><span class=\"ds-act ds-act-view\">👁</span></td></tr></tbody></table>",
+      "css": ".ds-table { width: 100%; border-collapse: collapse; font: 400 0.95rem 'Inter', system-ui, sans-serif; color: #212529; background: #ffffff; } .ds-table th { background: #0f172a; color: #ffffff; text-align: left; padding: 8px; font-weight: 700; } .ds-table td { padding: 8px; border-bottom: 1px solid #dee2e6; } .ds-table tbody tr:hover td { background: rgba(0,0,0,0.075); } .ds-grade { font-weight: 700; color: #4f46e5; font-variant-numeric: tabular-nums; } .ds-grade-low { color: #dc3545; } .ds-act { display: inline-flex; align-items: center; justify-content: center; width: 31px; height: 31px; margin-right: 4px; border-radius: 6px; font-size: 0.8rem; } .ds-act-edit { background: #ffc107; } .ds-act-del { background: #dc3545; color: #ffffff; } .ds-act-view { background: #0dcaf0; }"
+    },
+    {
+      "name": "Campo de Formulario",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Campo Bootstrap con etiqueta arriba y error en rojo debajo.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-nota\">Nota:</label><input id=\"ds-nota\" class=\"ds-input ds-input-error\" type=\"number\" value=\"8.5\"><div class=\"ds-error\">La nota debe estar entre 1.0 y 7.0.</div></div>",
+      "css": ".ds-field { max-width: 320px; font-family: 'Inter', system-ui, sans-serif; } .ds-field label { display: block; margin-bottom: 0.5rem; color: #212529; } .ds-input { width: 100%; box-sizing: border-box; padding: 6px 12px; font-size: 1rem; color: #212529; background: #ffffff; border: 1px solid #dee2e6; border-radius: 6px; transition: border-color 0.15s ease, box-shadow 0.15s ease; } .ds-input:focus-visible { outline: none; border-color: #a5b4fc; box-shadow: 0 0 0 0.25rem rgba(79,70,229,0.25); } .ds-input-error { border-color: #dc3545; } .ds-error { margin-top: 4px; font-size: 0.875rem; color: #dc3545; }"
+    },
+    {
+      "name": "Badge de Asistencia",
+      "kind": "chip",
+      "refersTo": "state-success",
+      "description": "Estado de asistencia: verde Presente, amarillo Justificado, rojo Ausente.",
+      "html": "<span class=\"ds-badge ds-badge-ok\">Presente</span> <span class=\"ds-badge ds-badge-just\">Justificado</span> <span class=\"ds-badge ds-badge-abs\">Ausente</span>",
+      "css": ".ds-badge { display: inline-block; padding: 0.35em 0.65em; font: 700 0.75em 'Inter', system-ui, sans-serif; border-radius: 6px; } .ds-badge-ok { background: #198754; color: #ffffff; } .ds-badge-just { background: #ffc107; color: #212529; } .ds-badge-abs { background: #dc3545; color: #ffffff; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El Libro de Clases Digital",
+    "overview": "Portal Escolar es el registro oficial del colegio: dónde está cada alumno, qué nota tiene y si vino a clases. Como un libro de clases, es confiable, tabular y legible, y cada dato tiene su casillero. La identidad vive en la portada: una pizarra azul pizarra oscura (slate-night → slate-dusk) escrita con tinta índigo-violeta. Las pantallas de trabajo (listados, formularios, detalles) son sobrias y precisas: Bootstrap 5.3, como exige el curso, con la tinta violeta como único acento de marca. El color se usa para mostrar el estado de un dato y no para decorar.\n\nLa densidad depende de la tarea. La portada respira (tarjetas amplias, 4rem de aire arriba) porque sirve para orientarse. Las tablas son densas y escaneables porque un docente revisa 180 notas y 120 asistencias de una vez. El sistema rechaza que el adorno compita con el dato: el degradado y las animaciones son la firma de la portada y no entran a las pantallas de trabajo.",
+    "keyCharacteristics": [
+      "Portada oscura en pizarra (#0f172a → #1e293b, 135°) con la tinta índigo-violeta como único acento.",
+      "Pantallas de trabajo claras sobre Bootstrap 5.3, con la barra y los encabezados de tabla en pizarra.",
+      "El color comunica estado: nota roja bajo 4.0, presente, ausente o justificado, y alertas de éxito o error.",
+      "Tipografía Inter en todo el sitio. Peso 800 solo en la portada; en las pantallas de trabajo la jerarquía la dan el tamaño y el espacio.",
+      "Paleta tomada de las escalas slate, indigo y violet de Tailwind, aunque el proyecto no usa Tailwind."
+    ],
+    "rules": [
+      {
+        "name": "The One Ink Rule",
+        "body": "La única tinta de marca es el par índigo-violeta. El azul de fábrica de Bootstrap (bootstrap-blue) está reemplazado en base_gestion.html y no debe volver: ningún componente nuevo lo usa como color.",
+        "section": "colors"
+      },
+      {
+        "name": "The Readable Ink Rule",
+        "body": "Sobre papel blanco o con texto blanco encima, la tinta es indigo-ink-deep (6.3:1). indigo-ink se usa solo en la portada, sobre la pizarra o en degradado.",
+        "section": "colors"
+      },
+      {
+        "name": "The Color Is State Rule",
+        "body": "En las pantallas de trabajo el color significa algo: rojo es nota roja o ausente, verde es presente, amarillo es justificado. Si un color no responde a un estado o a la acción principal, sobra.",
+        "section": "colors"
+      },
+      {
+        "name": "The Signature Gradient Rule",
+        "body": "El degradado azul → violeta → rosa es la firma de la portada y aparece en una sola palabra por pantalla. Nunca se usa en datos, tablas ni formularios.",
+        "section": "colors"
+      },
+      {
+        "name": "The Heavy Weight Rule",
+        "body": "El peso 800 se usa solo en la portada (título, marca y cifras). En las pantallas de trabajo los títulos van con el h3 de Bootstrap (500): ahí la jerarquía la marcan el tamaño y el espacio, no el grosor.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Workbench Rule",
+        "body": "Las pantallas de trabajo no llevan sombras ni elevación al pasar el cursor. Un libro de clases no flota: la jerarquía la dan el encabezado en pizarra y las filas.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do usar el índigo-violeta (indigo-ink, violet-ink) como el único acento de marca en toda pantalla nueva, incluido el color primario de Bootstrap en el CRUD.",
+      "Do reservar el rojo, el verde y el amarillo para el estado de los datos (nota roja, ausente, presente, justificado) y para los mensajes de éxito o error.",
+      "Do construir las pantallas de trabajo con los componentes de Bootstrap y las plantillas compartidas (base_gestion.html, formulario.html, detalle.html, acciones.html), como en el repo del profesor.",
+      "Do mantener las tablas planas y escaneables: encabezado en pizarra, Id primero, Acciones al final y nombres completos en vez de IDs.",
+      "Do usar Inter en todo el sitio. Se carga una sola vez en base.html (Google Fonts, pesos 400–900) y Bootstrap la toma desde --bs-body-font-family; no agregues otra familia."
+    ],
+    "donts": [
+      "Don't volver a usar bootstrap-blue (#0d6efd). Para cualquier componente de Bootstrap que se agregue, hay que remapear sus variables de azul a la tinta en base_gestion.html.",
+      "Don't llevar el degradado de firma, el peso 800, las sombras con brillo ni las animaciones de entrada a listados, formularios o detalles.",
+      "Don't usar color para decorar en las pantallas de trabajo. Si no comunica un estado ni la acción principal, va en Tinta o en gris.",
+      "Don't agregar el desplazamiento al pasar el cursor (translateY) a filas, botones de acción o campos de formulario. Es solo para la portada."
+    ]
+  }
+}

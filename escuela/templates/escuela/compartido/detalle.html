@@ -1,0 +1,31 @@
+{% extends 'escuela/base_gestion.html' %}
+
+{% block title %}Detalle {{ titulo }}{% endblock %}
+
+{% block gestion %}
+<h3>Detalle {{ titulo }}</h3>
+<p class="text-muted">{{ object }}</p>
+
+<table class="table table-striped">
+    <tbody>
+        {% for etiqueta, valor in campos %}
+        <tr>
+            <th class="w-25">{{ etiqueta|capfirst }}</th>
+            <td>
+                {% if valor is True %}Sí{% elif valor is False %}No{% elif valor is None or valor == '' %}--{% else %}{{ valor }}{% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<div class="d-flex justify-content-end gap-2">
+    <a href="{% url url_listado %}" class="btn btn-secondary">Volver al listado</a>
+    {% if url_eliminar %}
+    <a href="{% url url_eliminar object.pk %}" class="btn btn-danger">Eliminar</a>
+    {% endif %}
+    {% if url_editar %}
+    <a href="{% url url_editar object.pk %}" class="btn btn-warning">Editar</a>
+    {% endif %}
+</div>
+{% endblock %}

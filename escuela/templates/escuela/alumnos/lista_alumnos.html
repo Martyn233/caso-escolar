@@ -1,0 +1,38 @@
+{% extends 'escuela/base_gestion.html' %}
+
+{% block title %}Listado de Alumnos{% endblock %}
+
+{% block gestion %}
+<h3>Listado de Alumnos</h3>
+<br>
+
+<a href="{% url 'crear_alumno' %}" class="btn btn-primary">Agregar Alumno</a>
+<br>
+<br>
+
+<table class="table table-hover tabla-datos">
+    <thead class="table-dark">
+        <tr>
+            <th>Id</th>
+            <th>Alumno</th>
+            <th>RUT</th>
+            <th>Fecha Nacimiento</th>
+            <th>Apoderado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for alumno in object_list %}
+        <tr>
+            <td>{{ alumno.id }}</td>
+            <td>{{ alumno.usuario.get_full_name|default:alumno.usuario.username }}</td>
+            <td>{{ alumno.usuario.rut|default:'--' }}</td>
+            <td>{{ alumno.fecha_nacimiento }}</td>
+            <td>{{ alumno.apoderado }}</td>
+            {% include 'escuela/compartido/acciones.html' with editar='editar_alumno' eliminar='eliminar_alumno' detalle='detalle_alumno' pk=alumno.pk %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

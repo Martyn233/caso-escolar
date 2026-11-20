@@ -1,0 +1,146 @@
+[
+    {
+        "model": "escuela.alumno",
+        "pk": 1,
+        "fields": {
+            "usuario": 107,
+            "fecha_nacimiento": "2013-07-23",
+            "apoderado": "Kabosu Shiba",
+            "info_medica": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.alumno",
+        "pk": 2,
+        "fields": {
+            "usuario": 108,
+            "fecha_nacimiento": "2013-08-09",
+            "apoderado": "Balltze Bonk",
+            "info_medica": "Alergia a las hamburguesas",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.alumno",
+        "pk": 3,
+        "fields": {
+            "usuario": 109,
+            "fecha_nacimiento": "2013-05-17",
+            "apoderado": "Mamá Rana",
+            "info_medica": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.alumno",
+        "pk": 4,
+        "fields": {
+            "usuario": 110,
+            "fecha_nacimiento": "2013-03-27",
+            "apoderado": "Papá Wojak",
+            "info_medica": "Ansiedad en pruebas",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.alumno",
+        "pk": 5,
+        "fields": {
+            "usuario": 111,
+            "fecha_nacimiento": "2012-01-03",
+            "apoderado": "Pop Tart Cat",
+            "info_medica": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.alumno",
+        "pk": 6,
+        "fields": {
+            "usuario": 112,
+            "fecha_nacimiento": "2012-03-23",
+            "apoderado": "U Mad Bro",
+            "info_medica": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.alumno",
+        "pk": 7,
+        "fields": {
+            "usuario": 113,
+            "fecha_nacimiento": "2012-10-21",
+            "apoderado": "Bugs Chungus",
+            "info_medica": "Intolerancia a la lactosa",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.alumno",
+        "pk": 8,
+        "fields": {
+            "usuario": 114,
+            "fecha_nacimiento": "2013-04-05",
+            "apoderado": "Mamá de Brian",
+            "info_medica": "Asma",
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.alumno",
+        "pk": 9,
+        "fields": {
+            "usuario": 115,
+            "fecha_nacimiento": "2013-05-17",
+            "apoderado": "Papá Exitoso",
+            "info_medica": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.alumno",
+        "pk": 10,
+        "fields": {
+            "usuario": 116,
+            "fecha_nacimiento": "2012-08-03",
+            "apoderado": "Karen Senior",
+            "info_medica": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.alumno",
+        "pk": 11,
+        "fields": {
+            "usuario": 117,
+            "fecha_nacimiento": "2012-09-14",
+            "apoderado": "Astley Roll",
+            "info_medica": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    },
+    {
+        "model": "escuela.alumno",
+        "pk": 12,
+        "fields": {
+            "usuario": 118,
+            "fecha_nacimiento": "2012-12-31",
+            "apoderado": "Da Queen",
+            "info_medica": null,
+            "created_at": "2026-03-01T08:00:00-03:00",
+            "updated_at": "2026-03-01T08:00:00-03:00"
+        }
+    }
+]

@@ -1,0 +1,46 @@
+{% extends 'escuela/base_gestion.html' %}
+
+{% block title %}Listado de Asistencia{% endblock %}
+
+{% block gestion %}
+<h3>Listado de Asistencia</h3>
+<br>
+
+<a href="{% url 'crear_asistencia' %}" class="btn btn-primary">Registrar Asistencia</a>
+<br>
+<br>
+
+<table class="table table-hover tabla-datos">
+    <thead class="table-dark">
+        <tr>
+            <th>Id</th>
+            <th>Fecha</th>
+            <th>Alumno</th>
+            <th>Clase</th>
+            <th>Asistencia</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for asistencia in object_list %}
+        <tr>
+            <td>{{ asistencia.id }}</td>
+            <td>{{ asistencia.fecha }}</td>
+            <td>{{ asistencia.alumno.usuario.get_full_name|default:asistencia.alumno.usuario.username }}</td>
+            <td>{{ asistencia.clase }}</td>
+            <td>
+                {% if asistencia.presente %}
+                <span class="badge bg-success">Presente</span>
+                {% elif asistencia.justificado %}
+                <span class="badge bg-warning">Justificado</span>
+                {% else %}
+                <span class="badge bg-danger">Ausente</span>
+                {% endif %}
+            </td>
+            {% include 'escuela/compartido/acciones.html' with editar='editar_asistencia' eliminar='eliminar_asistencia' detalle='detalle_asistencia' pk=asistencia.pk %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

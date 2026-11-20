@@ -1,0 +1,38 @@
+{% extends 'escuela/base_gestion.html' %}
+
+{% block title %}Listado de Calificaciones{% endblock %}
+
+{% block gestion %}
+<h3>Listado de Calificaciones</h3>
+<br>
+
+<a href="{% url 'crear_calificacion' %}" class="btn btn-primary">Agregar Calificación</a>
+<br>
+<br>
+
+<table class="table table-hover tabla-datos">
+    <thead class="table-dark">
+        <tr>
+            <th>Id</th>
+            <th>Alumno</th>
+            <th>Clase</th>
+            <th>Nota</th>
+            <th>Ponderación</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for calificacion in object_list %}
+        <tr>
+            <td>{{ calificacion.id }}</td>
+            <td>{{ calificacion.alumno.usuario.get_full_name|default:calificacion.alumno.usuario.username }}</td>
+            <td>{{ calificacion.clase }}</td>
+            <td class="{% if calificacion.nota < 4 %}text-danger{% else %}text-primary{% endif %} fw-bold">{{ calificacion.nota }}</td>
+            <td>{{ calificacion.ponderacion }}%</td>
+            {% include 'escuela/compartido/acciones.html' with editar='editar_calificacion' eliminar='eliminar_calificacion' detalle='detalle_calificacion' pk=calificacion.pk %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
