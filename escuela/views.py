@@ -4,7 +4,8 @@ from django.contrib import messages
 from django.contrib.messages.views import SuccessMessageMixin
 from django.db.models import ProtectedError
 from django.views.generic import ListView, CreateView, UpdateView, DetailView, DeleteView
-from rest_framework import viewsets
+from rest_framework import viewsets, status
+from rest_framework.response import Response
 
 from .models import Usuario, Alumno, Docente, PeriodoAcademico, Asignatura, Curso
 from .models import Clase, Matricula, Calificacion, Asistencia, RegistroAuditoria
@@ -59,47 +60,60 @@ def bienvenida(request):
 # VIEWSETS (API)
 # =========================
 
-class UsuarioViewSet(viewsets.ModelViewSet):
+class BaseViewSet(viewsets.ModelViewSet):
+    """ViewSet común: si el registro tiene otros que dependen de él (on_delete=PROTECT),
+    el DELETE responde 409 Conflict con un mensaje en vez de un error 500."""
+
+    def destroy(self, request, *args, **kwargs):
+        try:
+            return super().destroy(request, *args, **kwargs)
+        except ProtectedError:
+            return Response(
+                {'detail': 'No se puede eliminar este registro porque otros registros dependen de él.'},
+                status=status.HTTP_409_CONFLICT,
+            )
+
+class UsuarioViewSet(BaseViewSet):
     queryset = Usuario.objects.all()
     serializer_class = UsuarioSerializer
 
-class AlumnoViewSet(viewsets.ModelViewSet):
+class AlumnoViewSet(BaseViewSet):
     queryset = Alumno.objects.all()
     serializer_class = AlumnoSerializer
 
-class DocenteViewSet(viewsets.ModelViewSet):
+class DocenteViewSet(BaseViewSet):
     queryset = Docente.objects.all()
     serializer_class = DocenteSerializer
 
-class PeriodoAcademicoViewSet(viewsets.ModelViewSet):
+class PeriodoAcademicoViewSet(BaseViewSet):
     queryset = PeriodoAcademico.objects.all()
     serializer_class = PeriodoAcademicoSerializer
 
-class AsignaturaViewSet(viewsets.ModelViewSet):
+class AsignaturaViewSet(BaseViewSet):
     queryset = Asignatura.objects.all()
     serializer_class = AsignaturaSerializer
 
-class CursoViewSet(viewsets.ModelViewSet):
+class CursoViewSet(BaseViewSet):
     queryset = Curso.objects.all()
     serializer_class = CursoSerializer
 
-class ClaseViewSet(viewsets.ModelViewSet):
+class ClaseViewSet(BaseViewSet):
     queryset = Clase.objects.all()
     serializer_class = ClaseSerializer
 
-class MatriculaViewSet(viewsets.ModelViewSet):
+class MatriculaViewSet(BaseViewSet):
     queryset = Matricula.objects.all()
     serializer_class = MatriculaSerializer
 
-class CalificacionViewSet(viewsets.ModelViewSet):
+class CalificacionViewSet(BaseViewSet):
     queryset = Calificacion.objects.all()
     serializer_class = CalificacionSerializer
 
-class AsistenciaViewSet(viewsets.ModelViewSet):
+class AsistenciaViewSet(BaseViewSet):
     queryset = Asistencia.objects.all()
     serializer_class = AsistenciaSerializer
 
-class RegistroAuditoriaViewSet(viewsets.ModelViewSet):
+class RegistroAuditoriaViewSet(BaseViewSet):
     queryset = RegistroAuditoria.objects.all()
     serializer_class = RegistroAuditoriaSerializer
 
