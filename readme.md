@@ -20,7 +20,9 @@ Sistema de gestión escolar hecho con **Django 6.1** y **Django REST Framework**
    | `sql/02_crear_usuario.sql` | Crea el usuario de la aplicación |
    | `sql/03_asignar_permisos.sql` | Le da permisos sobre `caso_escolar` |
 
-2. **Archivo `.env`** en la raíz del proyecto (junto a `manage.py`). Las credenciales se leen desde aquí con `python-decouple`; no están escritas en `settings.py`.
+   En `02_crear_usuario.sql`, reemplaza `CAMBIAR_POR_DB_PASSWORD` por la contraseña que vas a poner en `DB_PASSWORD`.
+
+2. **Archivo `.env`** en la raíz del proyecto (junto a `manage.py`). Copia `.env.example` como `.env` y completa los valores. Las credenciales se leen desde aquí con `python-decouple`; no están escritas en `settings.py`. El `.env` **no se sube al repositorio** (está en `.gitignore`) y se entrega aparte.
 
    | Variable | Descripción |
    |---|---|
