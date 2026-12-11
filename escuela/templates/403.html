@@ -1,0 +1,71 @@
+{% extends 'base.html' %}
+
+{% block title %}403 - Sin acceso | Portal Escolar{% endblock %}
+
+{% block estilos %}
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .codigo-error {
+            font-size: 8rem;
+            font-weight: 900;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(to right, #3b82f6, #8b5cf6, #ec4899);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .titulo-error {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            color: #f8fafc;
+        }
+
+        .mensaje-error {
+            font-size: 1.1rem;
+            color: #94a3b8;
+            max-width: 460px;
+            margin: 0 auto 2rem;
+            line-height: 1.6;
+        }
+
+        .boton-volver {
+            display: inline-block;
+            padding: 12px 32px;
+            font-weight: 600;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 50px;
+            background: linear-gradient(to right, #6366f1, #8b5cf6);
+        }
+
+        .boton-volver:hover {
+            color: #ffffff;
+            background: linear-gradient(to right, #4f46e5, #7c3aed);
+        }
+    </style>
+{% endblock %}
+
+{% block content %}
+    <main>
+        <div class="codigo-error">403</div>
+        <h1 class="titulo-error">No tienes acceso a esta página</h1>
+        <p class="mensaje-error">
+            Tu cuenta no tiene el permiso necesario para ver o modificar estos datos.
+            Si crees que es un error, pide a un administrador que revise tus grupos.
+        </p>
+        <a href="{% url 'bienvenida' %}" class="boton-volver">Volver al inicio</a>
+    </main>
+{% endblock %}

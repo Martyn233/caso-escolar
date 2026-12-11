@@ -1,4 +1,6 @@
 from django import forms
+from django.contrib.auth.models import Group, Permission
+from django.db.models import Q
 from . import models as mo
 
 str_opcion = '-- Selecciona una opción --'
@@ -192,3 +194,56 @@ class FormularioAsistencia(FormularioBase):
         widgets = {
             'fecha': campo_fecha()
         }
+
+
+ACCIONES_PERMISO = {'view': 'Ver', 'add': 'Agregar', 'change': 'Modificar', 'delete': 'Eliminar'}
+
+def nombre_permiso(permiso):
+    """Django guarda los permisos en inglés ("Can add alumno"); aquí se muestran como "Alumno · Agregar"."""
+    accion = permiso.codename.split('_')[0]
+    modelo = permiso.content_type.model_class()
+    tabla = modelo._meta.verbose_name if modelo else permiso.content_type.model
+    return f'{str(tabla).capitalize()} · {ACCIONES_PERMISO.get(accion, permiso.name)}'
+
+
+class FormularioGrupo(forms.ModelForm):
+    """Grupo con sus permisos y sus usuarios.
+    "usuarios" no es un campo de Group (la relación es inversa: user_set),
+    por eso se declara aparte y se guarda en save()."""
+
+    permissions = forms.ModelMultipleChoiceField(
+        label='Permisos',
+        queryset=Permission.objects.none(),
+        widget=forms.CheckboxSelectMultiple,
+        required=False,
+    )
+    usuarios = forms.ModelMultipleChoiceField(
+        label='Usuarios',
+        queryset=mo.Usuario.objects.order_by('rol', 'last_name', 'first_name'),
+        widget=forms.CheckboxSelectMultiple,
+        required=False,
+    )
+
+    class Meta:
+        model = Group
+        fields = ['name', 'permissions']
+        labels = {'name': 'Nombre del grupo'}
+        widgets = {
+            'name': forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'Ej: Docentes'}),
+        }
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        # Solo los permisos del sistema escolar y de los grupos (no los internos de Django)
+        self.fields['permissions'].queryset = Permission.objects.filter(
+            Q(content_type__app_label='escuela') | Q(content_type__model='group')
+        ).select_related('content_type').order_by('content_type__model', 'codename')
+        self.fields['permissions'].label_from_instance = nombre_permiso
+        if self.instance.pk:
+            self.fields['usuarios'].initial = self.instance.user_set.all()
+
+    def save(self, commit=True):
+        grupo = super().save(commit=commit)
+        if commit:
+            grupo.user_set.set(self.cleaned_data['usuarios'])
+        return grupo

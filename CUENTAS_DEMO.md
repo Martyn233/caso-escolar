@@ -16,6 +16,8 @@ La cuenta `martyn` (superusuario) no es parte de los datos de prueba y mantiene 
 
 ## Ojo
 
-Ninguna de estas cuentas tiene `is_staff`, así que **no pueden entrar al panel `/admin/`** (y el botón "Iniciar sesión" de la portada usa ese login). Para entrar al admin usa `martyn`. El inicio de sesión por rol todavía no existe en el proyecto.
+Estas cuentas entran por `/login/`. Lo que cada una puede ver y hacer depende de su grupo (Administradores, Docentes, Alumnos), así que primero ejecuta `python manage.py crear_grupos`. Sin grupo, la cuenta entra pero no ve ninguna sección.
+
+Ninguna de estas cuentas tiene `is_staff`, así que **no pueden entrar al panel `/admin/`**. Para entrar al admin usa `martyn`.
 
 Si vuelves a cargar los fixtures, las contraseñas se mantienen, porque el hash ya está guardado en `01_usuarios.json`.

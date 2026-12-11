@@ -170,15 +170,34 @@
                 </li>
 
                 <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle{% if '/escuela/auditoria/' in ruta %} active{% endif %}"
+                    <a class="nav-link dropdown-toggle{% if '/escuela/auditoria/' in ruta or '/escuela/grupos/' in ruta %} active{% endif %}"
                         data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Sistema</a>
                     <div class="dropdown-menu">
                         <a class="dropdown-item{% if '/escuela/auditoria/' in ruta %} active" aria-current="page{% endif %}" href="{% url 'listado_auditoria' %}">Auditoría</a>
+                        <a class="dropdown-item{% if '/escuela/grupos/' in ruta %} active" aria-current="page{% endif %}" href="{% url 'listado_grupos' %}">Grupos y permisos</a>
+                        {% if user.is_staff %}
                         <a class="dropdown-item" href="{% url 'admin:index' %}">Panel de administración</a>
+                        {% endif %}
+                        <div class="dropdown-divider"></div>
                         <a class="dropdown-item" href="/escuela/">API</a>
+                        <a class="dropdown-item" href="{% url 'swagger' %}">Documentación API (Swagger)</a>
+                        <a class="dropdown-item" href="{% url 'redoc' %}">Documentación API (ReDoc)</a>
                     </div>
                 </li>
             </ul>
+
+            {% if user.is_authenticated %}
+            <span class="navbar-text me-3">
+                <i class="bi bi-person-circle"></i> {{ user.get_full_name|default:user.username }}
+            </span>
+            <!-- Desde Django 5 el cierre de sesión debe enviarse por POST -->
+            <form action="{% url 'logout' %}" method="post" class="d-inline">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-outline-light btn-sm">
+                    Cerrar sesión <i class="bi bi-box-arrow-right"></i>
+                </button>
+            </form>
+            {% endif %}
         </div>
     </div>
 </nav>

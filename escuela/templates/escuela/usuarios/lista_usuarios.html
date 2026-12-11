@@ -6,7 +6,9 @@
 <h3>Listado de Usuarios</h3>
 <br>
 
+{% if puede_agregar %}
 <a href="{% url 'crear_usuario' %}" class="btn btn-primary">Agregar Usuario</a>
+{% endif %}
 <br>
 <br>
 

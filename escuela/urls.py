@@ -82,5 +82,11 @@ urlpatterns = [
     path('auditoria/listado_auditoria', views.ListadoAuditoria.as_view(), name='listado_auditoria'),
     path('auditoria/<int:pk>/detalle_auditoria', views.DetalleAuditoria.as_view(), name='detalle_auditoria'),
 
+    path('grupos/listado_grupos', views.ListadoGrupos.as_view(), name='listado_grupos'),
+    path('grupos/crear_grupo', views.CrearGrupo.as_view(), name='crear_grupo'),
+    path('grupos/<int:pk>/editar_grupo', views.ActualizarGrupo.as_view(), name='editar_grupo'),
+    path('grupos/<int:pk>/detalle_grupo', views.DetalleGrupo.as_view(), name='detalle_grupo'),
+    path('grupos/<int:pk>/eliminar_grupo', views.EliminarGrupo.as_view(), name='eliminar_grupo'),
+
     path('', include(enrutador.urls)),
 ]

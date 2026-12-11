@@ -1,0 +1,155 @@
+{% extends 'base.html' %}
+
+{% block title %}Iniciar sesión | Portal Escolar{% endblock %}
+
+{% block estilos %}
+    <style>
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            background-attachment: fixed;
+            color: #f8fafc;
+        }
+
+        .acceso {
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .acceso-marca {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            margin-bottom: 1.75rem;
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: #f8fafc;
+        }
+
+        .acceso-marca svg {
+            color: #a78bfa;
+        }
+
+        .acceso-tarjeta {
+            background: rgba(30, 41, 59, 0.85);
+            border: 1px solid rgba(148, 163, 184, 0.18);
+            border-radius: 16px;
+            padding: 2rem;
+        }
+
+        .acceso-tarjeta h1 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 0.35rem;
+        }
+
+        .acceso-tarjeta .bajada {
+            color: #94a3b8;
+            margin-bottom: 1.5rem;
+        }
+
+        .acceso-tarjeta .form-label {
+            color: #cbd5e1;
+            font-weight: 600;
+        }
+
+        .acceso-tarjeta .form-control {
+            background: #0f172a;
+            border-color: rgba(148, 163, 184, 0.3);
+            color: #f8fafc;
+        }
+
+        .acceso-tarjeta .form-control:focus {
+            background: #0f172a;
+            border-color: #818cf8;
+            box-shadow: 0 0 0 0.25rem rgba(99, 102, 241, 0.3);
+            color: #f8fafc;
+        }
+
+        .boton-entrar {
+            width: 100%;
+            padding: 0.7rem;
+            font-weight: 700;
+            color: #ffffff;
+            border: none;
+            border-radius: 50px;
+            background: linear-gradient(to right, #6366f1, #8b5cf6);
+        }
+
+        .boton-entrar:hover {
+            background: linear-gradient(to right, #4f46e5, #7c3aed);
+        }
+
+        .boton-entrar:focus-visible {
+            outline: 3px solid #a5b4fc;
+            outline-offset: 2px;
+        }
+
+        .error-acceso {
+            background: rgba(239, 68, 68, 0.12);
+            border: 1px solid rgba(239, 68, 68, 0.45);
+            color: #fecaca;
+            border-radius: 10px;
+            padding: 0.75rem 1rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .acceso-pie {
+            margin-top: 1.25rem;
+            text-align: center;
+        }
+
+        .acceso-pie a {
+            color: #c4b5fd;
+        }
+    </style>
+{% endblock %}
+
+{% block content %}
+<main class="acceso">
+    <div class="acceso-marca">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+        </svg>
+        Portal Escolar
+    </div>
+
+    <div class="acceso-tarjeta">
+        <h1>Iniciar sesión</h1>
+        <p class="bajada">Ingresa con tu usuario del colegio.</p>
+
+        {% if form.errors %}
+        <div class="error-acceso" role="alert">
+            Tu nombre de usuario y contraseña no coinciden. Inténtalo nuevamente.
+        </div>
+        {% endif %}
+
+        <form method="post" action="{% url 'login' %}">
+            {% csrf_token %}
+            <input type="hidden" name="next" value="{{ next }}">
+
+            <div class="mb-3">
+                <label for="id_username" class="form-label">Nombre de usuario</label>
+                <input type="text" name="username" id="id_username" class="form-control"
+                    value="{{ form.username.value|default:'' }}" autocomplete="username" autofocus required>
+            </div>
+
+            <div class="mb-4">
+                <label for="id_password" class="form-label">Contraseña</label>
+                <input type="password" name="password" id="id_password" class="form-control"
+                    autocomplete="current-password" required>
+            </div>
+
+            <button type="submit" class="boton-entrar">Entrar <i class="bi bi-box-arrow-in-right"></i></button>
+        </form>
+
+        <p class="acceso-pie"><a href="{% url 'password_reset' %}">¿Olvidaste tu contraseña?</a></p>
+    </div>
+</main>
+{% endblock %}

@@ -6,7 +6,9 @@
 <h3>Listado de Cursos</h3>
 <br>
 
+{% if puede_agregar %}
 <a href="{% url 'crear_curso' %}" class="btn btn-primary">Agregar Curso</a>
+{% endif %}
 <br>
 <br>
 

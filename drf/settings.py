@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'rest_framework',
     'escuela',
+    'drf_yasg',
 ]
 
 AUTH_USER_MODEL = 'escuela.Usuario'
@@ -141,7 +142,37 @@ REST_FRAMEWORK = {
     'DATETIME_INPUT_FORMATS': ['%d-%m-%Y %H:%M:%S', '%d-%m-%Y', 'iso-8601'],
     'DATE_FORMAT': '%d-%m-%Y',
     'DATE_INPUT_FORMATS': ['%d-%m-%Y', 'iso-8601'],
+
+    # La API exige iniciar sesión (sesión del navegador o usuario/contraseña)
+    # y revisa los permisos del modelo: ver, agregar, cambiar o eliminar.
+    'DEFAULT_AUTHENTICATION_CLASSES': [
+        'rest_framework.authentication.SessionAuthentication',
+        'rest_framework.authentication.BasicAuthentication',
+    ],
+    'DEFAULT_PERMISSION_CLASSES': [
+        'escuela.permisos.PermisosDelModelo',
+    ],
 }
+
+# Documentación de la API (Swagger): permite probar los endpoints con usuario y contraseña
+SWAGGER_SETTINGS = {
+    'SECURITY_DEFINITIONS': {
+        'basic': {'type': 'basic'},
+    },
+}
+
+
+# Inicio y cierre de sesión
+# https://docs.djangoproject.com/en/6.1/topics/auth/default/
+
+LOGIN_URL = 'login'
+LOGIN_REDIRECT_URL = '/'
+LOGOUT_REDIRECT_URL = 'login'
+
+# La sesión dura 1 hora, expira al cerrar el navegador y se guarda en la base de datos
+SESSION_COOKIE_AGE = 3600
+SESSION_EXPIRE_AT_BROWSER_CLOSE = True
+SESSION_ENGINE = 'django.contrib.sessions.backends.db'
 
 
 # Email

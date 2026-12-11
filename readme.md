@@ -5,6 +5,8 @@ Sistema de gestión escolar hecho con **Django 6.1** y **Django REST Framework**
 - **API REST** (ViewSets de DRF): `GET`, `POST`, `PUT`, `PATCH` y `DELETE` sobre cada entidad.
 - **CRUD con páginas HTML** (vistas basadas en clases: ListView, CreateView, UpdateView, DetailView y DeleteView), con Bootstrap y DataTables.
 
+Todo exige **iniciar sesión**, y cada acción (ver, agregar, modificar, eliminar) depende de los **permisos del grupo** del usuario. La API está documentada con **Swagger** y **ReDoc**.
+
 ## Requisitos
 
 - Python 3.12 o superior
@@ -47,8 +49,11 @@ Sistema de gestión escolar hecho con **Django 6.1** y **Django REST Framework**
    ```powershell
    python manage.py migrate
    python manage.py loaddata 01_usuarios 02_docentes 03_alumnos 04_periodos 05_asignaturas 06_cursos 07_clases 08_matriculas 09_calificaciones 10_asistencias 11_auditoria
+   python manage.py crear_grupos
    python manage.py createsuperuser
    ```
+
+   `crear_grupos` crea un grupo por rol, le asigna sus permisos y agrega a cada usuario al grupo de su rol. Se puede volver a ejecutar sin problema (por ejemplo, después de crear usuarios nuevos).
 
 5. **Ejecutar.** Con `DEBUG=False`, `--insecure` hace que Django sirva los archivos estáticos:
 
@@ -56,11 +61,31 @@ Sistema de gestión escolar hecho con **Django 6.1** y **Django REST Framework**
    python manage.py runserver --insecure
    ```
 
-   Abre http://127.0.0.1:8000/
+   Abre http://127.0.0.1:8000/ (te pedirá iniciar sesión).
+
+## Inicio de sesión, grupos y permisos
+
+- Login: `/login/` · Cerrar sesión: botón **Cerrar sesión** de la barra (se envía por `POST`).
+- Sin sesión, cualquier página redirige al login. Con sesión pero sin el permiso necesario, se muestra la página **403**.
+- Las vistas usan `LoginRequiredMixin` y `PermissionRequiredMixin` con el permiso de cada acción, por ejemplo `escuela.view_alumno`, `escuela.add_calificacion`. Los botones Agregar, Editar y Eliminar solo aparecen si el usuario tiene ese permiso.
+- La sesión dura 1 hora y expira al cerrar el navegador.
+
+| Grupo | Puede |
+|---|---|
+| Administradores | Ver, agregar, modificar y eliminar todo, y administrar los grupos |
+| Docentes | Ver alumnos, docentes, matrículas, periodos, asignaturas, cursos y clases; gestionar calificaciones y asistencia |
+| Alumnos | Ver periodos, asignaturas, cursos, clases, calificaciones y asistencia |
+| Apoderados | Lo mismo que Alumnos |
+
+Los grupos se administran en **Sistema → Grupos y permisos** (`/escuela/grupos/listado_grupos`): nombre, permisos y usuarios de cada grupo. Un superusuario tiene todos los permisos sin estar en un grupo.
 
 ## Endpoints de la API REST
 
 Raíz de la API: http://127.0.0.1:8000/escuela/
+
+Documentación: http://127.0.0.1:8000/swagger/ (permite probar los endpoints) y http://127.0.0.1:8000/redoc/ (solo lectura).
+
+La API exige iniciar sesión (sesión del navegador o usuario y contraseña con *Basic Auth*) y aplica los mismos permisos que las páginas: `GET` necesita `view`, `POST` necesita `add`, `PUT`/`PATCH` necesitan `change` y `DELETE` necesita `delete`. Sin sesión o sin permiso responde **403**.
 
 | Recurso | Listar y crear (`GET`, `POST`) | Ver, editar y borrar (`GET`, `PUT`, `PATCH`, `DELETE`) |
 |---|---|---|
@@ -86,4 +111,6 @@ Desde la portada, botón **Gestionar** de cada tarjeta, o por ejemplo:
 - Crear: `/escuela/alumnos/crear_alumno`
 - Editar, detalle y eliminar: `/escuela/alumnos/<id>/editar_alumno`, `/detalle_alumno` y `/eliminar_alumno`
 
-Panel de administración: `/admin/`. Las cuentas de prueba están en `CUENTAS_DEMO.md`.
+Grupos: `/escuela/grupos/listado_grupos`.
+
+Panel de administración: `/admin/` (solo cuentas con `is_staff`). Las cuentas de prueba están en `CUENTAS_DEMO.md`.

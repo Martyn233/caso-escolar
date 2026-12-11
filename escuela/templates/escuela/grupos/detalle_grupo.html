@@ -1,0 +1,63 @@
+{% extends 'escuela/base_gestion.html' %}
+
+{% block title %}Detalle de Grupo{% endblock %}
+
+{% block gestion %}
+<h3>Detalle de Grupo: {{ object.name }}</h3>
+<br>
+
+<h5>Usuarios del grupo</h5>
+<table class="table table-hover tabla-datos">
+    <thead class="table-dark">
+        <tr>
+            <th>Usuario</th>
+            <th>Nombre completo</th>
+            <th>Rol</th>
+            <th>RUT</th>
+            <th>Correo</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for usuario in object.user_set.all %}
+        <tr>
+            <td>{{ usuario.username }}</td>
+            <td>{{ usuario.get_full_name|default:'--' }}</td>
+            <td>{{ usuario.get_rol_display }}</td>
+            <td>{{ usuario.rut|default:'--' }}</td>
+            <td>{{ usuario.email|default:'--' }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+<br>
+
+<h5>Permisos del grupo</h5>
+<table class="table table-hover tabla-datos">
+    <thead class="table-dark">
+        <tr>
+            <th>Tabla</th>
+            <th>Acción</th>
+            <th>Código</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for permiso in object.permissions.all %}
+        <tr>
+            <td>{{ permiso.content_type.name|capfirst }}</td>
+            <td>{% if 'view_' in permiso.codename %}Ver{% elif 'add_' in permiso.codename %}Agregar{% elif 'change_' in permiso.codename %}Modificar{% else %}Eliminar{% endif %}</td>
+            <td><code>{{ permiso.content_type.app_label }}.{{ permiso.codename }}</code></td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<div class="d-flex justify-content-end gap-2">
+    <a href="{% url 'listado_grupos' %}" class="btn btn-secondary">Volver al listado</a>
+    {% if puede_eliminar %}
+    <a href="{% url 'eliminar_grupo' object.pk %}" class="btn btn-danger">Eliminar</a>
+    {% endif %}
+    {% if puede_editar %}
+    <a href="{% url 'editar_grupo' object.pk %}" class="btn btn-warning">Editar</a>
+    {% endif %}
+</div>
+{% endblock %}

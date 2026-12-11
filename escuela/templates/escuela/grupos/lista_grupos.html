@@ -1,0 +1,38 @@
+{% extends 'escuela/base_gestion.html' %}
+
+{% block title %}Listado de Grupos{% endblock %}
+
+{% block gestion %}
+<h3>Grupos y Permisos</h3>
+<p class="text-muted">Cada usuario hereda los permisos de los grupos a los que pertenece.</p>
+
+{% if puede_agregar %}
+<a href="{% url 'crear_grupo' %}" class="btn btn-primary">Agregar Grupo</a>
+{% endif %}
+<br>
+<br>
+
+<table class="table table-hover tabla-datos">
+    <thead class="table-dark">
+        <tr>
+            <th>Id</th>
+            <th>Grupo</th>
+            <th>Usuarios</th>
+            <th>Permisos</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for grupo in object_list %}
+        <tr>
+            <td>{{ grupo.id }}</td>
+            <td>{{ grupo.name }}</td>
+            <td>{{ grupo.user_set.all|length }}</td>
+            <td>{{ grupo.permissions.all|length }}</td>
+            {% include 'escuela/compartido/acciones.html' with editar='editar_grupo' eliminar='eliminar_grupo' detalle='detalle_grupo' pk=grupo.pk %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

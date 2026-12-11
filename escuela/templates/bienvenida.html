@@ -140,6 +140,11 @@
             flex-wrap: wrap;
         }
 
+        .sin-permisos {
+            color: #94a3b8;
+            text-align: center;
+        }
+
         /* ===== Secciones y tarjetas ===== */
         .contenido {
             max-width: 1150px;
@@ -305,12 +310,12 @@
             {% if user.is_authenticated %}
                 <span>Hola, <strong>{{ user.get_full_name|default:user.username }}</strong></span>
                 <!-- En Django 5+ cerrar sesión debe hacerse con POST -->
-                <form method="post" action="{% url 'admin:logout' %}">
+                <form method="post" action="{% url 'logout' %}">
                     {% csrf_token %}
                     <button type="submit" class="boton boton-secundario">Cerrar sesión</button>
                 </form>
             {% else %}
-                <a href="{% url 'admin:login' %}?next=/" class="boton boton-primario">Iniciar sesión</a>
+                <a href="{% url 'login' %}" class="boton boton-primario">Iniciar sesión</a>
             {% endif %}
         </div>
     </header>
@@ -320,12 +325,15 @@
         <h1>Gestión <span class="resaltado">Escolar</span></h1>
         <p>
             Administra alumnos, docentes, cursos, calificaciones y asistencia
-            desde un solo lugar. Usa el <strong>Panel</strong> para gestionar los datos
+            desde un solo lugar. Usa <strong>Gestionar</strong> para trabajar los datos
             con formularios, o la <strong>API</strong> para consultarlos en formato JSON.
         </p>
         <div class="acciones">
+            {% if user.is_staff %}
             <a href="{% url 'admin:index' %}" class="boton boton-primario">⚙️ Panel de administración</a>
+            {% endif %}
             <a href="/escuela/" class="boton boton-secundario">🔗 Explorar la API</a>
+            <a href="{% url 'swagger' %}" class="boton boton-secundario">📖 Documentación API</a>
         </div>
     </section>
 
@@ -354,6 +362,8 @@
                     {% endfor %}
                 </div>
             </section>
+        {% empty %}
+            <p class="sin-permisos">Tu cuenta aún no tiene permisos asignados. Pide a un administrador que te agregue a un grupo.</p>
         {% endfor %}
     </main>
 

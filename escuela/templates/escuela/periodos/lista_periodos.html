@@ -6,7 +6,9 @@
 <h3>Listado de Periodos Académicos</h3>
 <br>
 
+{% if puede_agregar %}
 <a href="{% url 'crear_periodo' %}" class="btn btn-primary">Agregar Periodo</a>
+{% endif %}
 <br>
 <br>
 

@@ -2,7 +2,10 @@ from django.shortcuts import render, redirect
 from django.urls import reverse
 from django.contrib import messages
 from django.contrib.messages.views import SuccessMessageMixin
-from django.db.models import ProtectedError
+from django.contrib.auth.decorators import login_required
+from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin
+from django.contrib.auth.models import Group
+from django.db.models import Prefetch, ProtectedError
 from django.views.generic import ListView, CreateView, UpdateView, DetailView, DeleteView
 from rest_framework import viewsets, status
 from rest_framework.response import Response
@@ -39,11 +42,15 @@ SECCIONES = [
     ]),
 ]
 
+@login_required
 def bienvenida(request):
     grupos = []
     for titulo_grupo, items in SECCIONES:
         tarjetas = []
         for titulo, icono, descripcion, modelo, ruta_api in items:
+            # Solo se muestran las secciones que el usuario tiene permiso de ver
+            if not request.user.has_perm(f'escuela.view_{modelo._meta.model_name}'):
+                continue
             tarjetas.append({
                 'titulo': titulo,
                 'icono': icono,
@@ -53,7 +60,8 @@ def bienvenida(request):
                 'url_lista': reverse(f'listado_{ruta_api}'),
                 'url_api': f'/escuela/{ruta_api}/',
             })
-        grupos.append({'titulo': titulo_grupo, 'tarjetas': tarjetas})
+        if tarjetas:
+            grupos.append({'titulo': titulo_grupo, 'tarjetas': tarjetas})
     return render(request, 'bienvenida.html', {'grupos': grupos})
 
 # =========================
@@ -123,7 +131,10 @@ class RegistroAuditoriaViewSet(BaseViewSet):
 # las entidades, así que estas clases les pasan el título y las rutas a usar.
 # =========================
 
-class ContextoGestion:
+class ContextoGestion(LoginRequiredMixin, PermissionRequiredMixin):
+    """Todas las vistas del CRUD exigen iniciar sesión (LoginRequiredMixin) y el permiso
+    indicado en permission_required (PermissionRequiredMixin). Sin sesión se redirige al
+    login; con sesión pero sin permiso se responde 403."""
     titulo = ''        # nombre de la entidad en singular, ej: 'Alumno'
     url_listado = ''   # nombre de la ruta del listado, ej: 'listado_alumnos'
 
@@ -131,10 +142,22 @@ class ContextoGestion:
         contexto = super().get_context_data(**kwargs)
         contexto['titulo'] = self.titulo
         contexto['url_listado'] = self.url_listado
+
+        # Para mostrar u ocultar los botones Agregar / Editar / Eliminar según los permisos.
+        # Ocultar un botón no protege la URL: eso lo hace permission_required.
+        modelo = self.model or self.get_queryset().model
+        nombre = f'{modelo._meta.app_label}.%s_{modelo._meta.model_name}'
+        usuario = self.request.user
+        contexto['puede_agregar'] = usuario.has_perm(nombre % 'add')
+        contexto['puede_editar'] = usuario.has_perm(nombre % 'change')
+        contexto['puede_eliminar'] = usuario.has_perm(nombre % 'delete')
         return contexto
 
     def get_success_url(self):
         return reverse(self.url_listado)
+
+class ListadoBase(ContextoGestion, ListView):
+    pass
 
 class CrearBase(ContextoGestion, SuccessMessageMixin, CreateView):
     template_name = 'escuela/compartido/formulario.html'
@@ -189,23 +212,27 @@ class EliminarBase(ContextoGestion, DeleteView):
 # CRUD MANUAL - USUARIOS
 # =========================
 
-class ListadoUsuarios(ListView):
+class ListadoUsuarios(ListadoBase):
+    permission_required = 'escuela.view_usuario'
     model = Usuario
     template_name = 'escuela/usuarios/lista_usuarios.html'
 
 class CrearUsuario(CrearBase):
+    permission_required = 'escuela.add_usuario'
     model = Usuario
     form_class = fo.FormularioCrearUsuario
     titulo = 'Usuario'
     url_listado = 'listado_usuarios'
 
 class ActualizarUsuario(ActualizarBase):
+    permission_required = 'escuela.change_usuario'
     model = Usuario
     form_class = fo.FormularioUsuario
     titulo = 'Usuario'
     url_listado = 'listado_usuarios'
 
 class DetalleUsuario(DetalleBase):
+    permission_required = 'escuela.view_usuario'
     model = Usuario
     titulo = 'Usuario'
     url_listado = 'listado_usuarios'
@@ -213,6 +240,7 @@ class DetalleUsuario(DetalleBase):
     url_eliminar = 'eliminar_usuario'
 
 class EliminarUsuario(EliminarBase):
+    permission_required = 'escuela.delete_usuario'
     model = Usuario
     titulo = 'Usuario'
     url_listado = 'listado_usuarios'
@@ -221,23 +249,27 @@ class EliminarUsuario(EliminarBase):
 # CRUD MANUAL - ALUMNOS
 # =========================
 
-class ListadoAlumnos(ListView):
+class ListadoAlumnos(ListadoBase):
+    permission_required = 'escuela.view_alumno'
     queryset = Alumno.objects.select_related('usuario')
     template_name = 'escuela/alumnos/lista_alumnos.html'
 
 class CrearAlumno(CrearBase):
+    permission_required = 'escuela.add_alumno'
     model = Alumno
     form_class = fo.FormularioAlumno
     titulo = 'Alumno'
     url_listado = 'listado_alumnos'
 
 class ActualizarAlumno(ActualizarBase):
+    permission_required = 'escuela.change_alumno'
     model = Alumno
     form_class = fo.FormularioAlumno
     titulo = 'Alumno'
     url_listado = 'listado_alumnos'
 
 class DetalleAlumno(DetalleBase):
+    permission_required = 'escuela.view_alumno'
     model = Alumno
     titulo = 'Alumno'
     url_listado = 'listado_alumnos'
@@ -245,6 +277,7 @@ class DetalleAlumno(DetalleBase):
     url_eliminar = 'eliminar_alumno'
 
 class EliminarAlumno(EliminarBase):
+    permission_required = 'escuela.delete_alumno'
     model = Alumno
     titulo = 'Alumno'
     url_listado = 'listado_alumnos'
@@ -253,23 +286,27 @@ class EliminarAlumno(EliminarBase):
 # CRUD MANUAL - DOCENTES
 # =========================
 
-class ListadoDocentes(ListView):
+class ListadoDocentes(ListadoBase):
+    permission_required = 'escuela.view_docente'
     queryset = Docente.objects.select_related('usuario')
     template_name = 'escuela/docentes/lista_docentes.html'
 
 class CrearDocente(CrearBase):
+    permission_required = 'escuela.add_docente'
     model = Docente
     form_class = fo.FormularioDocente
     titulo = 'Docente'
     url_listado = 'listado_docentes'
 
 class ActualizarDocente(ActualizarBase):
+    permission_required = 'escuela.change_docente'
     model = Docente
     form_class = fo.FormularioDocente
     titulo = 'Docente'
     url_listado = 'listado_docentes'
 
 class DetalleDocente(DetalleBase):
+    permission_required = 'escuela.view_docente'
     model = Docente
     titulo = 'Docente'
     url_listado = 'listado_docentes'
@@ -277,6 +314,7 @@ class DetalleDocente(DetalleBase):
     url_eliminar = 'eliminar_docente'
 
 class EliminarDocente(EliminarBase):
+    permission_required = 'escuela.delete_docente'
     model = Docente
     titulo = 'Docente'
     url_listado = 'listado_docentes'
@@ -285,23 +323,27 @@ class EliminarDocente(EliminarBase):
 # CRUD MANUAL - PERIODOS ACADÉMICOS
 # =========================
 
-class ListadoPeriodos(ListView):
+class ListadoPeriodos(ListadoBase):
+    permission_required = 'escuela.view_periodoacademico'
     model = PeriodoAcademico
     template_name = 'escuela/periodos/lista_periodos.html'
 
 class CrearPeriodo(CrearBase):
+    permission_required = 'escuela.add_periodoacademico'
     model = PeriodoAcademico
     form_class = fo.FormularioPeriodo
     titulo = 'Periodo'
     url_listado = 'listado_periodos'
 
 class ActualizarPeriodo(ActualizarBase):
+    permission_required = 'escuela.change_periodoacademico'
     model = PeriodoAcademico
     form_class = fo.FormularioPeriodo
     titulo = 'Periodo'
     url_listado = 'listado_periodos'
 
 class DetallePeriodo(DetalleBase):
+    permission_required = 'escuela.view_periodoacademico'
     model = PeriodoAcademico
     titulo = 'Periodo'
     url_listado = 'listado_periodos'
@@ -309,6 +351,7 @@ class DetallePeriodo(DetalleBase):
     url_eliminar = 'eliminar_periodo'
 
 class EliminarPeriodo(EliminarBase):
+    permission_required = 'escuela.delete_periodoacademico'
     model = PeriodoAcademico
     titulo = 'Periodo'
     url_listado = 'listado_periodos'
@@ -317,23 +360,27 @@ class EliminarPeriodo(EliminarBase):
 # CRUD MANUAL - ASIGNATURAS
 # =========================
 
-class ListadoAsignaturas(ListView):
+class ListadoAsignaturas(ListadoBase):
+    permission_required = 'escuela.view_asignatura'
     model = Asignatura
     template_name = 'escuela/asignaturas/lista_asignaturas.html'
 
 class CrearAsignatura(CrearBase):
+    permission_required = 'escuela.add_asignatura'
     model = Asignatura
     form_class = fo.FormularioAsignatura
     titulo = 'Asignatura'
     url_listado = 'listado_asignaturas'
 
 class ActualizarAsignatura(ActualizarBase):
+    permission_required = 'escuela.change_asignatura'
     model = Asignatura
     form_class = fo.FormularioAsignatura
     titulo = 'Asignatura'
     url_listado = 'listado_asignaturas'
 
 class DetalleAsignatura(DetalleBase):
+    permission_required = 'escuela.view_asignatura'
     model = Asignatura
     titulo = 'Asignatura'
     url_listado = 'listado_asignaturas'
@@ -341,6 +388,7 @@ class DetalleAsignatura(DetalleBase):
     url_eliminar = 'eliminar_asignatura'
 
 class EliminarAsignatura(EliminarBase):
+    permission_required = 'escuela.delete_asignatura'
     model = Asignatura
     titulo = 'Asignatura'
     url_listado = 'listado_asignaturas'
@@ -349,23 +397,27 @@ class EliminarAsignatura(EliminarBase):
 # CRUD MANUAL - CURSOS
 # =========================
 
-class ListadoCursos(ListView):
+class ListadoCursos(ListadoBase):
+    permission_required = 'escuela.view_curso'
     queryset = Curso.objects.select_related('periodo', 'docente_jefe__usuario')
     template_name = 'escuela/cursos/lista_cursos.html'
 
 class CrearCurso(CrearBase):
+    permission_required = 'escuela.add_curso'
     model = Curso
     form_class = fo.FormularioCurso
     titulo = 'Curso'
     url_listado = 'listado_cursos'
 
 class ActualizarCurso(ActualizarBase):
+    permission_required = 'escuela.change_curso'
     model = Curso
     form_class = fo.FormularioCurso
     titulo = 'Curso'
     url_listado = 'listado_cursos'
 
 class DetalleCurso(DetalleBase):
+    permission_required = 'escuela.view_curso'
     model = Curso
     titulo = 'Curso'
     url_listado = 'listado_cursos'
@@ -373,6 +425,7 @@ class DetalleCurso(DetalleBase):
     url_eliminar = 'eliminar_curso'
 
 class EliminarCurso(EliminarBase):
+    permission_required = 'escuela.delete_curso'
     model = Curso
     titulo = 'Curso'
     url_listado = 'listado_cursos'
@@ -381,23 +434,27 @@ class EliminarCurso(EliminarBase):
 # CRUD MANUAL - CLASES
 # =========================
 
-class ListadoClases(ListView):
+class ListadoClases(ListadoBase):
+    permission_required = 'escuela.view_clase'
     queryset = Clase.objects.select_related('curso__periodo', 'asignatura', 'docente__usuario')
     template_name = 'escuela/clases/lista_clases.html'
 
 class CrearClase(CrearBase):
+    permission_required = 'escuela.add_clase'
     model = Clase
     form_class = fo.FormularioClase
     titulo = 'Clase'
     url_listado = 'listado_clases'
 
 class ActualizarClase(ActualizarBase):
+    permission_required = 'escuela.change_clase'
     model = Clase
     form_class = fo.FormularioClase
     titulo = 'Clase'
     url_listado = 'listado_clases'
 
 class DetalleClase(DetalleBase):
+    permission_required = 'escuela.view_clase'
     model = Clase
     titulo = 'Clase'
     url_listado = 'listado_clases'
@@ -405,6 +462,7 @@ class DetalleClase(DetalleBase):
     url_eliminar = 'eliminar_clase'
 
 class EliminarClase(EliminarBase):
+    permission_required = 'escuela.delete_clase'
     model = Clase
     titulo = 'Clase'
     url_listado = 'listado_clases'
@@ -413,23 +471,27 @@ class EliminarClase(EliminarBase):
 # CRUD MANUAL - MATRÍCULAS
 # =========================
 
-class ListadoMatriculas(ListView):
+class ListadoMatriculas(ListadoBase):
+    permission_required = 'escuela.view_matricula'
     queryset = Matricula.objects.select_related('alumno__usuario', 'curso__periodo')
     template_name = 'escuela/matriculas/lista_matriculas.html'
 
 class CrearMatricula(CrearBase):
+    permission_required = 'escuela.add_matricula'
     model = Matricula
     form_class = fo.FormularioMatricula
     titulo = 'Matrícula'
     url_listado = 'listado_matriculas'
 
 class ActualizarMatricula(ActualizarBase):
+    permission_required = 'escuela.change_matricula'
     model = Matricula
     form_class = fo.FormularioMatricula
     titulo = 'Matrícula'
     url_listado = 'listado_matriculas'
 
 class DetalleMatricula(DetalleBase):
+    permission_required = 'escuela.view_matricula'
     model = Matricula
     titulo = 'Matrícula'
     url_listado = 'listado_matriculas'
@@ -437,6 +499,7 @@ class DetalleMatricula(DetalleBase):
     url_eliminar = 'eliminar_matricula'
 
 class EliminarMatricula(EliminarBase):
+    permission_required = 'escuela.delete_matricula'
     model = Matricula
     titulo = 'Matrícula'
     url_listado = 'listado_matriculas'
@@ -445,23 +508,27 @@ class EliminarMatricula(EliminarBase):
 # CRUD MANUAL - CALIFICACIONES
 # =========================
 
-class ListadoCalificaciones(ListView):
+class ListadoCalificaciones(ListadoBase):
+    permission_required = 'escuela.view_calificacion'
     queryset = Calificacion.objects.select_related('alumno__usuario', 'clase__asignatura', 'clase__curso')
     template_name = 'escuela/calificaciones/lista_calificaciones.html'
 
 class CrearCalificacion(CrearBase):
+    permission_required = 'escuela.add_calificacion'
     model = Calificacion
     form_class = fo.FormularioCalificacion
     titulo = 'Calificación'
     url_listado = 'listado_calificaciones'
 
 class ActualizarCalificacion(ActualizarBase):
+    permission_required = 'escuela.change_calificacion'
     model = Calificacion
     form_class = fo.FormularioCalificacion
     titulo = 'Calificación'
     url_listado = 'listado_calificaciones'
 
 class DetalleCalificacion(DetalleBase):
+    permission_required = 'escuela.view_calificacion'
     model = Calificacion
     titulo = 'Calificación'
     url_listado = 'listado_calificaciones'
@@ -469,6 +536,7 @@ class DetalleCalificacion(DetalleBase):
     url_eliminar = 'eliminar_calificacion'
 
 class EliminarCalificacion(EliminarBase):
+    permission_required = 'escuela.delete_calificacion'
     model = Calificacion
     titulo = 'Calificación'
     url_listado = 'listado_calificaciones'
@@ -477,23 +545,27 @@ class EliminarCalificacion(EliminarBase):
 # CRUD MANUAL - ASISTENCIAS
 # =========================
 
-class ListadoAsistencias(ListView):
+class ListadoAsistencias(ListadoBase):
+    permission_required = 'escuela.view_asistencia'
     queryset = Asistencia.objects.select_related('alumno__usuario', 'clase__asignatura', 'clase__curso')
     template_name = 'escuela/asistencias/lista_asistencias.html'
 
 class CrearAsistencia(CrearBase):
+    permission_required = 'escuela.add_asistencia'
     model = Asistencia
     form_class = fo.FormularioAsistencia
     titulo = 'Asistencia'
     url_listado = 'listado_asistencias'
 
 class ActualizarAsistencia(ActualizarBase):
+    permission_required = 'escuela.change_asistencia'
     model = Asistencia
     form_class = fo.FormularioAsistencia
     titulo = 'Asistencia'
     url_listado = 'listado_asistencias'
 
 class DetalleAsistencia(DetalleBase):
+    permission_required = 'escuela.view_asistencia'
     model = Asistencia
     titulo = 'Asistencia'
     url_listado = 'listado_asistencias'
@@ -501,6 +573,7 @@ class DetalleAsistencia(DetalleBase):
     url_eliminar = 'eliminar_asistencia'
 
 class EliminarAsistencia(EliminarBase):
+    permission_required = 'escuela.delete_asistencia'
     model = Asistencia
     titulo = 'Asistencia'
     url_listado = 'listado_asistencias'
@@ -509,11 +582,57 @@ class EliminarAsistencia(EliminarBase):
 # AUDITORÍA (solo lectura: es la bitácora del sistema)
 # =========================
 
-class ListadoAuditoria(ListView):
+class ListadoAuditoria(ListadoBase):
+    permission_required = 'escuela.view_registroauditoria'
     queryset = RegistroAuditoria.objects.select_related('usuario_responsable')
     template_name = 'escuela/auditoria/lista_auditoria.html'
 
 class DetalleAuditoria(DetalleBase):
+    permission_required = 'escuela.view_registroauditoria'
     model = RegistroAuditoria
     titulo = 'Registro de Auditoría'
     url_listado = 'listado_auditoria'
+
+# =========================
+# GRUPOS Y PERMISOS
+# Un grupo reúne permisos y usuarios: el usuario hereda los permisos de sus grupos.
+# Group es un modelo de Django (app "auth"), por eso sus permisos son auth.*_group
+# =========================
+
+class ListadoGrupos(ListadoBase):
+    permission_required = 'auth.view_group'
+    queryset = Group.objects.prefetch_related('permissions', 'user_set').order_by('name')
+    template_name = 'escuela/grupos/lista_grupos.html'
+
+class CrearGrupo(CrearBase):
+    permission_required = 'auth.add_group'
+    model = Group
+    form_class = fo.FormularioGrupo
+    template_name = 'escuela/grupos/formulario_grupo.html'
+    titulo = 'Grupo'
+    url_listado = 'listado_grupos'
+
+class ActualizarGrupo(ActualizarBase):
+    permission_required = 'auth.change_group'
+    model = Group
+    form_class = fo.FormularioGrupo
+    template_name = 'escuela/grupos/formulario_grupo.html'
+    titulo = 'Grupo'
+    url_listado = 'listado_grupos'
+
+class DetalleGrupo(ContextoGestion, DetailView):
+    permission_required = 'auth.view_group'
+    model = Group
+    template_name = 'escuela/grupos/detalle_grupo.html'
+    titulo = 'Grupo'
+    url_listado = 'listado_grupos'
+    queryset = Group.objects.prefetch_related(
+        'permissions__content_type',
+        Prefetch('user_set', queryset=Usuario.objects.order_by('last_name', 'first_name')),
+    )
+
+class EliminarGrupo(EliminarBase):
+    permission_required = 'auth.delete_group'
+    model = Group
+    titulo = 'Grupo'
+    url_listado = 'listado_grupos'
