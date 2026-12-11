@@ -14,13 +14,13 @@ Todo exige **iniciar sesión**, y cada acción (ver, agregar, modificar, elimina
 
 ## Instalación
 
-1. **Base de datos.** Ejecuta como `root`, en este orden, los scripts de la carpeta `sql/`:
+1. **Base de datos.** Ejecuta como `root`, en este orden, los scripts de la carpeta `scripts_sql/`:
 
    | Script | Qué hace |
    |---|---|
-   | `sql/01_crear_base_datos.sql` | Crea la base de datos `caso_escolar` (utf8mb4) |
-   | `sql/02_crear_usuario.sql` | Crea el usuario de la aplicación |
-   | `sql/03_asignar_permisos.sql` | Le da permisos sobre `caso_escolar` |
+   | `scripts_sql/01_crear_base_datos.sql` | Crea la base de datos `caso_escolar` (utf8mb4) |
+   | `scripts_sql/02_crear_usuario.sql` | Crea el usuario de la aplicación |
+   | `scripts_sql/03_asignar_permisos.sql` | Le da permisos sobre `caso_escolar` |
 
    En `02_crear_usuario.sql`, reemplaza `CAMBIAR_POR_DB_PASSWORD` por la contraseña que vas a poner en `DB_PASSWORD`.
 
@@ -114,3 +114,27 @@ Desde la portada, botón **Gestionar** de cada tarjeta, o por ejemplo:
 Grupos: `/escuela/grupos/listado_grupos`.
 
 Panel de administración: `/admin/` (solo cuentas con `is_staff`). Las cuentas de prueba están en `CUENTAS_DEMO.md`.
+
+## Estructura del proyecto
+
+```
+caso-escolar/
+├── drf/                      # Configuración de Django (settings.py, urls.py)
+├── escuela/                  # Aplicación
+│   ├── fixtures/             # Datos de prueba, un archivo por entidad
+│   ├── management/commands/  # Comando crear_grupos
+│   ├── migrations/
+│   ├── templates/            # Plantillas HTML (login en registration/, 403 y 404)
+│   ├── documentacion.py      # Textos y respuestas de Swagger / ReDoc
+│   ├── forms.py
+│   ├── models.py
+│   ├── permisos.py           # Permisos de la API según el grupo del usuario
+│   ├── serializers.py
+│   ├── urls.py
+│   └── views.py              # ViewSets de la API y vistas del CRUD
+├── scripts_sql/              # Creación de la base, del usuario y de sus permisos
+├── static/                   # Bootstrap, DataTables y jQuery
+├── .env.example              # Variables de entorno de ejemplo (el .env real no se sube)
+├── requirements.txt
+└── README.md
+```

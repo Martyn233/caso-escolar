@@ -13,9 +13,9 @@ from rest_framework.response import Response
 from .models import Usuario, Alumno, Docente, PeriodoAcademico, Asignatura, Curso
 from .models import Clase, Matricula, Calificacion, Asistencia, RegistroAuditoria
 
-from .serializer import UsuarioSerializer, AlumnoSerializer, DocenteSerializer, PeriodoAcademicoSerializer
-from .serializer import AsignaturaSerializer, CursoSerializer, ClaseSerializer, MatriculaSerializer
-from .serializer import CalificacionSerializer, AsistenciaSerializer, RegistroAuditoriaSerializer
+from .serializers import UsuarioSerializer, AlumnoSerializer, DocenteSerializer, PeriodoAcademicoSerializer
+from .serializers import AsignaturaSerializer, CursoSerializer, ClaseSerializer, MatriculaSerializer
+from .serializers import CalificacionSerializer, AsistenciaSerializer, RegistroAuditoriaSerializer
 
 from . import forms as fo
 from .documentacion import documentar
