@@ -156,6 +156,8 @@ REST_FRAMEWORK = {
 
 # Documentación de la API (Swagger): permite probar los endpoints con usuario y contraseña
 SWAGGER_SETTINGS = {
+    # Agrega a cada operación las respuestas 400, 403, 404 y 409 (ver escuela/documentacion.py)
+    'DEFAULT_AUTO_SCHEMA_CLASS': 'escuela.documentacion.EsquemaEscuela',
     'SECURITY_DEFINITIONS': {
         'basic': {'type': 'basic'},
     },

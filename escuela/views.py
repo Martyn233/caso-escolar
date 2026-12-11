@@ -18,6 +18,7 @@ from .serializer import AsignaturaSerializer, CursoSerializer, ClaseSerializer, 
 from .serializer import CalificacionSerializer, AsistenciaSerializer, RegistroAuditoriaSerializer
 
 from . import forms as fo
+from .documentacion import documentar
 
 # Secciones que se muestran en la página de inicio: (titulo, icono, descripcion, modelo, ruta de la API)
 SECCIONES = [
@@ -81,46 +82,57 @@ class BaseViewSet(viewsets.ModelViewSet):
                 status=status.HTTP_409_CONFLICT,
             )
 
+@documentar('usuarios', 'usuario', 'Cuentas de acceso con su rol (administrador, docente, alumno o apoderado).')
 class UsuarioViewSet(BaseViewSet):
     queryset = Usuario.objects.all()
     serializer_class = UsuarioSerializer
 
+@documentar('alumnos', 'alumno', 'Fichas de estudiantes: fecha de nacimiento, apoderado e información médica.')
 class AlumnoViewSet(BaseViewSet):
     queryset = Alumno.objects.all()
     serializer_class = AlumnoSerializer
 
+@documentar('docentes', 'docente', 'Profesores y su especialidad.')
 class DocenteViewSet(BaseViewSet):
     queryset = Docente.objects.all()
     serializer_class = DocenteSerializer
 
+@documentar('periodos académicos', 'periodo académico', 'Años y semestres académicos.')
 class PeriodoAcademicoViewSet(BaseViewSet):
     queryset = PeriodoAcademico.objects.all()
     serializer_class = PeriodoAcademicoSerializer
 
+@documentar('asignaturas', 'asignatura', 'Ramos que imparte la escuela.')
 class AsignaturaViewSet(BaseViewSet):
     queryset = Asignatura.objects.all()
     serializer_class = AsignaturaSerializer
 
+@documentar('cursos', 'curso', 'Cursos de cada periodo y su docente jefe.')
 class CursoViewSet(BaseViewSet):
     queryset = Curso.objects.all()
     serializer_class = CursoSerializer
 
+@documentar('clases', 'clase', 'Una asignatura dictada por un docente en un curso.')
 class ClaseViewSet(BaseViewSet):
     queryset = Clase.objects.all()
     serializer_class = ClaseSerializer
 
+@documentar('matrículas', 'matrícula', 'Inscripción de un alumno en un curso.')
 class MatriculaViewSet(BaseViewSet):
     queryset = Matricula.objects.all()
     serializer_class = MatriculaSerializer
 
+@documentar('calificaciones', 'calificación', 'Notas de 1.0 a 7.0 de cada alumno por clase.')
 class CalificacionViewSet(BaseViewSet):
     queryset = Calificacion.objects.all()
     serializer_class = CalificacionSerializer
 
+@documentar('asistencias', 'asistencia', 'Registro de presente, ausente o justificado por clase y fecha.')
 class AsistenciaViewSet(BaseViewSet):
     queryset = Asistencia.objects.all()
     serializer_class = AsistenciaSerializer
 
+@documentar('auditoría', 'registro de auditoría', 'Bitácora de los cambios realizados en el sistema.')
 class RegistroAuditoriaViewSet(BaseViewSet):
     queryset = RegistroAuditoria.objects.all()
     serializer_class = RegistroAuditoriaSerializer
